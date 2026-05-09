@@ -1,0 +1,377 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Archive / Timeline - SERALATHAN</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-fixed": "#ffe173",
+                      "on-secondary-container": "#715d00",
+                      "on-tertiary-fixed-variant": "#4a3d7c",
+                      "surface-variant": "#e2e2e2",
+                      "error-container": "#ffdad6",
+                      "on-tertiary-container": "#362967",
+                      "on-background": "#1b1b1b",
+                      "inverse-on-surface": "#f1f1f1",
+                      "inverse-primary": "#ffb3b0",
+                      "on-surface-variant": "#584140",
+                      "surface-container-highest": "#e2e2e2",
+                      "secondary": "#705d00",
+                      "secondary-fixed-dim": "#e8c426",
+                      "outline-variant": "#e0bfbd",
+                      "on-primary-container": "#6d0010",
+                      "surface-container-high": "#e8e8e8",
+                      "primary": "#ae2f34",
+                      "on-primary": "#ffffff",
+                      "primary-fixed-dim": "#ffb3b0",
+                      "surface-dim": "#dadada",
+                      "surface-container-low": "#f3f3f3",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary": "#ffffff",
+                      "primary-container": "#ff6b6b",
+                      "error": "#ba1a1a",
+                      "outline": "#8c706f",
+                      "on-surface": "#1b1b1b",
+                      "on-tertiary-fixed": "#1e0e4e",
+                      "surface-bright": "#f9f9f9",
+                      "surface-container": "#eeeeee",
+                      "tertiary-container": "#a092d7",
+                      "on-error": "#ffffff",
+                      "tertiary-fixed-dim": "#ccbeff",
+                      "surface-tint": "#ae2f34",
+                      "inverse-surface": "#303030",
+                      "background": "#f9f9f9",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary-fixed": "#410006",
+                      "primary-fixed": "#ffdad8",
+                      "surface": "#f9f9f9",
+                      "on-secondary-fixed": "#221b00",
+                      "tertiary-fixed": "#e7deff",
+                      "secondary-container": "#fdd73b",
+                      "on-error-container": "#93000a",
+                      "on-primary-fixed-variant": "#8c1520",
+                      "on-secondary-fixed-variant": "#554500",
+                      "tertiary": "#625595"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "stack-lg": "32px",
+                      "stack-sm": "8px",
+                      "margin-mobile": "16px",
+                      "stack-md": "16px",
+                      "margin-desktop": "48px",
+                      "unit": "4px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": ["Space Grotesk"],
+                      "label-bold": ["Space Grotesk"],
+                      "body-lg": ["Space Grotesk"],
+                      "display-xl": ["Space Grotesk"],
+                      "headline-md": ["Space Grotesk"],
+                      "body-md": ["Space Grotesk"],
+                      "headline-lg": ["Space Grotesk"],
+                      "label-mono": ["Space Grotesk"]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": ["32px", {"lineHeight": "1.1", "fontWeight": "700"}],
+                      "label-bold": ["14px", {"lineHeight": "1.0", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                      "display-xl": ["80px", {"lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                      "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "headline-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-mono": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "400"}]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        /* Halftone Pattern Background */
+        .bg-halftone {
+            background-image: radial-gradient(#1b1b1b 1px, transparent 1px);
+            background-size: 10px 10px;
+        }
+        .bg-grid {
+            background-image: linear-gradient(to right, #e2e2e2 1px, transparent 1px), linear-gradient(to bottom, #e2e2e2 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        
+        /* Hard Shadows */
+        .shadow-hard {
+            box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+        }
+        .shadow-hard-lg {
+            box-shadow: 8px 8px 0px 0px rgba(0,0,0,1);
+        }
+        
+        /* Button Interactions */
+        .btn-neo {
+            transition: all 0.1s ease-in-out;
+        }
+        .btn-neo:active {
+            transform: translate(4px, 4px);
+            box-shadow: none !important;
+        }
+        
+        /* Input Focus */
+        .input-neo:focus {
+            background-color: #ffd93d; /* Fallback if variable missing, matching spec */
+            color: #1b1b1b;
+            outline: none;
+        }
+      </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md overflow-x-hidden bg-grid selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="bg-background dark:bg-background docked full-width top-0 border-b-4 border-on-background dark:border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] sticky z-50">
+<div class="flex justify-between items-center w-full px-gutter py-4 h-20 max-w-7xl mx-auto">
+<!-- Brand Logo -->
+<a class="font-display-xl text-headline-md font-black uppercase tracking-tighter text-on-background dark:text-on-background hover:-translate-y-1 transition-transform" href="#">
+                SERALATHAN
+            </a>
+<!-- Navigation Links (Desktop) -->
+<div class="hidden md:flex items-center gap-8">
+<!-- Active Item -->
+<a class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim underline decoration-4 underline-offset-8 hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none px-2 py-1" href="#">
+                    Archive
+                </a>
+<a class="font-headline-md text-headline-md text-on-background dark:text-on-background font-bold hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none px-2 py-1" href="#">
+                    Experience
+                </a>
+<a class="font-headline-md text-headline-md text-on-background dark:text-on-background font-bold hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none px-2 py-1" href="#">
+                    Projects
+                </a>
+<a class="font-headline-md text-headline-md text-on-background dark:text-on-background font-bold hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none px-2 py-1" href="#">
+                    Admin
+                </a>
+</div>
+<!-- Trailing Action -->
+<div class="flex items-center gap-4">
+<a class="font-label-bold text-label-bold bg-primary text-on-primary border-4 border-on-background px-6 py-3 shadow-hard btn-neo uppercase hidden sm:block" href="#">
+                    Hire Me
+                </a>
+<!-- Mobile Menu Button -->
+<button class="md:hidden border-4 border-on-background bg-secondary-container p-2 shadow-hard btn-neo flex items-center justify-center">
+<span class="material-symbols-outlined font-bold">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-7xl mx-auto px-gutter py-margin-desktop flex flex-col gap-margin-desktop">
+<!-- Header & Search/Filter Section -->
+<header class="flex flex-col gap-stack-lg border-b-8 border-on-background pb-margin-desktop relative">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-stack-lg z-10">
+<div class="max-w-2xl bg-white p-6 border-4 border-on-background shadow-hard-lg -rotate-1">
+<h1 class="font-display-xl text-display-xl text-on-background mb-4 uppercase">Archive.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant font-bold border-l-4 border-primary pl-4">
+                        A living record of builds, write-ups, and certified struggles. Search, filter, or just scroll the timeline.
+                    </p>
+</div>
+<!-- Search & Filters -->
+<div class="w-full md:w-auto flex flex-col gap-stack-md bg-secondary-container p-6 border-4 border-on-background shadow-hard translate-x-2 rotate-1">
+<!-- Search Bar -->
+<div class="relative flex items-center w-full md:w-80">
+<span class="material-symbols-outlined absolute left-4 text-on-background font-bold z-10">search</span>
+<input class="w-full pl-12 pr-4 py-3 border-4 border-on-background font-label-bold text-label-bold bg-white input-neo shadow-hard focus:shadow-none transition-shadow" placeholder="Search the archive..." type="text"/>
+</div>
+<!-- Category Toggles (Radios functioning as filters) -->
+<div class="flex flex-wrap gap-2">
+<label class="cursor-pointer">
+<input checked="" class="peer sr-only" name="category" type="radio"/>
+<span class="px-4 py-2 border-2 border-on-background bg-white font-label-mono text-label-mono uppercase peer-checked:bg-on-background peer-checked:text-background hover:bg-surface-variant transition-colors inline-block shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] peer-checked:translate-x-[2px] peer-checked:translate-y-[2px] peer-checked:shadow-none">All</span>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="category" type="radio"/>
+<span class="px-4 py-2 border-2 border-on-background bg-white font-label-mono text-label-mono uppercase peer-checked:bg-on-background peer-checked:text-background hover:bg-surface-variant transition-colors inline-block shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] peer-checked:translate-x-[2px] peer-checked:translate-y-[2px] peer-checked:shadow-none">Projects</span>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="category" type="radio"/>
+<span class="px-4 py-2 border-2 border-on-background bg-white font-label-mono text-label-mono uppercase peer-checked:bg-on-background peer-checked:text-background hover:bg-surface-variant transition-colors inline-block shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] peer-checked:translate-x-[2px] peer-checked:translate-y-[2px] peer-checked:shadow-none">Blogs</span>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="category" type="radio"/>
+<span class="px-4 py-2 border-2 border-on-background bg-white font-label-mono text-label-mono uppercase peer-checked:bg-on-background peer-checked:text-background hover:bg-surface-variant transition-colors inline-block shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] peer-checked:translate-x-[2px] peer-checked:translate-y-[2px] peer-checked:shadow-none">Certs</span>
+</label>
+</div>
+</div>
+</div>
+<!-- Decorative Halftone Block behind header -->
+<div class="absolute right-0 top-0 w-1/3 h-full bg-halftone opacity-20 -z-10 pointer-events-none"></div>
+</header>
+<!-- Pinned Section -->
+<section class="flex flex-col gap-stack-lg">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-headline-md font-bold" style="font-variation-settings: 'FILL' 1;">push_pin</span>
+<h2 class="font-headline-lg text-headline-lg text-on-background uppercase bg-secondary-fixed inline-block px-2 border-2 border-on-background shadow-hard -rotate-1">Featured Posts</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Pinned Card 1 -->
+<article class="bg-white border-4 border-on-background shadow-hard-lg flex flex-col relative group transition-transform hover:-translate-y-2 hover:rotate-1">
+<div class="h-48 border-b-4 border-on-background bg-primary-container relative overflow-hidden">
+<img alt="Code on screen" class="w-full h-full object-cover mix-blend-multiply grayscale contrast-150 group-hover:grayscale-0 transition-all duration-300" data-alt="A neo-brutalist style image of computer code on a monitor screen. The code is dense and technical. The lighting is harsh and high-contrast, fitting a DIY, punk-rock aesthetic. The overall color palette is dominated by stark blacks, whites, and raw red accents. The mood is intense and focused." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbRJJ9pJjF3T7_8Fj6w9SQW87PgRnxkDG5nAuhqLfQFN586wgRp49K6_-UzNS4VNbtOA6FNyf20whSOlxNu-grYAQqwZXXELwgEg7BkLIYvu144SDUX0wDoESOslADoxgOl8XDpLqZMQ4lN8l0RZ9zK4DyCkeBtEy15ExZek3r5gzfXbYJ_J8qzfh28OG5zKzY1c5rLBfKn6p4euwPHaOASpTsQEJgwx_7XsZdrPTGcY_kQNTiJtqVdJhdIKH43GtMKhABankJXSn-"/>
+<div class="absolute top-4 left-4 bg-on-background text-background px-3 py-1 font-label-mono text-label-mono border-2 border-background shadow-hard uppercase">Project</div>
+</div>
+<div class="p-6 flex flex-col flex-grow gap-4">
+<time class="font-label-mono text-label-mono text-on-surface-variant font-bold border-b-2 border-on-surface-variant inline-block w-max">OCT 24, 2023</time>
+<h3 class="font-headline-md text-headline-md text-on-background hover:text-primary transition-colors line-clamp-2">Rebuilding the Engine: Rust in Production</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">A deep dive into rewriting our core microservices in Rust. Spoilers: the borrow checker won, but so did our performance metrics.</p>
+<div class="mt-auto pt-4 flex flex-wrap gap-2">
+<span class="px-2 py-1 bg-surface-variant border-2 border-on-background font-label-mono text-label-mono text-on-background">#rust</span>
+<span class="px-2 py-1 bg-surface-variant border-2 border-on-background font-label-mono text-label-mono text-on-background">#backend</span>
+</div>
+</div>
+</article>
+<!-- Pinned Card 2 -->
+<article class="bg-secondary-fixed border-4 border-on-background shadow-hard-lg flex flex-col relative group transition-transform hover:-translate-y-2 hover:-rotate-1">
+<div class="p-6 flex flex-col flex-grow gap-4 h-full justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<div class="bg-background text-on-background px-3 py-1 font-label-mono text-label-mono border-2 border-on-background shadow-hard uppercase">Blog</div>
+<span class="material-symbols-outlined text-on-background text-headline-md">electric_bolt</span>
+</div>
+<time class="font-label-mono text-label-mono text-on-background font-bold border-b-2 border-on-background inline-block w-max mb-4">SEP 12, 2023</time>
+<h3 class="font-headline-md text-headline-md text-on-background line-clamp-3 bg-white border-2 border-on-background p-2 shadow-hard">Why "Best Practices" Are Holding You Back</h3>
+<p class="font-body-md text-body-md text-on-background font-bold mt-4 line-clamp-4">Sometimes you need to break the rules to ship. A manifesto on pragmatic engineering over dogmatic architecture patterns.</p>
+</div>
+<div class="flex flex-wrap gap-2 mt-4">
+<span class="px-2 py-1 bg-white border-2 border-on-background font-label-mono text-label-mono text-on-background shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">#opinion</span>
+<span class="px-2 py-1 bg-white border-2 border-on-background font-label-mono text-label-mono text-on-background shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">#engineering</span>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Divider -->
+<div class="w-full h-8 border-y-8 border-on-background bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCI+PHBhdGggZD0iTTAgMGwyMCAyMEw0MCAwIiBzdHJva2U9IiMxYjFiMWIiIHN0cm9rZS13aWR0aD0iNCIgZmlsbD0ibm9uZSIvPjwvc3ZnPg==')] opacity-50"></div>
+<!-- Timeline Section -->
+<section class="flex flex-col">
+<!-- Year Marker: 2023 -->
+<div class="relative mb-stack-lg flex items-center">
+<h2 class="font-display-xl text-display-xl text-on-background bg-secondary-container border-4 border-on-background px-6 py-2 shadow-hard-lg z-10 rotate-2">2023</h2>
+<div class="absolute left-0 w-full h-2 bg-on-background -z-0"></div>
+</div>
+<!-- Timeline Entries Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-margin-desktop relative">
+<!-- Vertical Timeline Line (Desktop) -->
+<div class="hidden md:block absolute left-[50%] top-0 bottom-0 w-2 bg-on-background -translate-x-1/2 z-0 border-x-2 border-background"></div>
+<!-- Entry 1 (Left) -->
+<div class="md:col-span-5 flex flex-col md:items-end text-left md:text-right relative z-10 group">
+<div class="hidden md:block absolute right-[-48px] top-8 w-6 h-6 bg-primary border-4 border-on-background rounded-none shadow-hard z-20 group-hover:scale-125 transition-transform"></div>
+<article class="bg-white border-4 border-on-background shadow-hard p-6 w-full transform group-hover:-translate-x-2 transition-transform">
+<div class="flex flex-col md:items-end gap-2 mb-4">
+<span class="bg-tertiary-container text-on-tertiary-container px-2 py-1 font-label-mono text-label-mono border-2 border-on-background inline-block w-max uppercase">Cert</span>
+<time class="font-label-mono text-label-mono text-on-surface-variant font-bold">AUG 05, 2023</time>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-2">AWS Certified Solutions Architect â€“ Professional</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Finally cleared the SAP-C02. The scenario questions were brutal, but the preparation fundamentally changed how I design systems.</p>
+<a class="font-label-bold text-label-bold text-primary underline decoration-2 underline-offset-4 hover:bg-primary hover:text-on-primary px-1 transition-colors" href="#">View Credential â†’</a>
+</article>
+</div>
+<!-- Spacer for right side -->
+<div class="md:col-span-7"></div>
+<!-- Spacer for left side -->
+<div class="md:col-span-7 md:order-3"></div>
+<!-- Entry 2 (Right) -->
+<div class="md:col-span-5 md:order-4 flex flex-col items-start relative z-10 group mt-8 md:mt-[-4rem]">
+<div class="hidden md:block absolute left-[-48px] top-8 w-6 h-6 bg-secondary-fixed border-4 border-on-background rounded-none shadow-hard z-20 group-hover:scale-125 transition-transform"></div>
+<article class="bg-background border-4 border-on-background shadow-hard p-6 w-full transform group-hover:translate-x-2 transition-transform border-l-8 border-l-primary relative overflow-hidden">
+<!-- Halftone bg inside card -->
+<div class="absolute inset-0 bg-halftone opacity-10 pointer-events-none"></div>
+<div class="relative z-10">
+<div class="flex flex-col items-start gap-2 mb-4">
+<span class="bg-on-background text-background px-2 py-1 font-label-mono text-label-mono border-2 border-on-background inline-block w-max uppercase">Project</span>
+<time class="font-label-mono text-label-mono text-on-surface-variant font-bold">JUN 20, 2023</time>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-2">Terminal-UI Dashboard V2</h3>
+<div class="border-2 border-on-background bg-on-background p-4 mb-4 shadow-hard">
+<code class="font-label-mono text-label-mono text-secondary-fixed block">&gt; npm install -g tui-dash</code>
+<code class="font-label-mono text-label-mono text-surface-variant block">&gt; tui-dash start --prod</code>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">A complete rewrite of the CLI dashboard tool. Now supporting custom widgets and real-time socket connections.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 bg-white border-2 border-on-background font-label-mono text-label-mono text-on-background">#cli</span>
+<span class="px-2 py-1 bg-white border-2 border-on-background font-label-mono text-label-mono text-on-background">#typescript</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+<!-- Year Marker: 2022 -->
+<div class="relative mb-stack-lg flex items-center mt-margin-desktop">
+<h2 class="font-display-xl text-display-xl text-on-background bg-surface-variant border-4 border-on-background px-6 py-2 shadow-hard-lg z-10 -rotate-2">2022</h2>
+<div class="absolute left-0 w-full h-2 bg-on-background -z-0"></div>
+</div>
+<!-- Timeline Entries Grid (2022) -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter relative">
+<div class="hidden md:block absolute left-[50%] top-0 bottom-0 w-2 bg-on-background -translate-x-1/2 z-0 border-x-2 border-background"></div>
+<!-- Entry 3 (Left) -->
+<div class="md:col-span-5 flex flex-col md:items-end text-left md:text-right relative z-10 group">
+<div class="hidden md:block absolute right-[-48px] top-8 w-6 h-6 bg-white border-4 border-on-background rounded-none shadow-hard z-20 group-hover:scale-125 transition-transform"></div>
+<article class="bg-primary-container border-4 border-on-background shadow-hard p-6 w-full transform group-hover:-translate-x-2 transition-transform">
+<div class="flex flex-col md:items-end gap-2 mb-4">
+<span class="bg-background text-on-background px-2 py-1 font-label-mono text-label-mono border-2 border-on-background inline-block w-max uppercase">Blog</span>
+<time class="font-label-mono text-label-mono text-on-primary-container font-bold">NOV 11, 2022</time>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-primary-container mb-2 bg-white inline-block px-2 border-2 border-on-background rotate-1">CSS is Awesome (and Terrifying)</h3>
+<p class="font-body-md text-body-md text-on-primary-container mt-2 font-bold">Exploring the depths of modern CSS features, grid layouts, and why sometimes you just need to brute-force a layout with hard shadows.</p>
+</article>
+</div>
+</div>
+<!-- Load More Button -->
+<div class="flex justify-center mt-margin-desktop pt-margin-desktop border-t-8 border-on-background border-dashed">
+<button class="font-headline-md text-headline-md bg-white text-on-background border-4 border-on-background px-8 py-4 shadow-hard-lg btn-neo uppercase flex items-center gap-2 hover:bg-secondary-container group">
+                    Load More History
+                    <span class="material-symbols-outlined group-hover:animate-bounce">arrow_downward</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-on-background dark:bg-on-background full-width border-t-8 border-on-background flat no shadows mt-auto">
+<div class="flex flex-col items-start w-full px-gutter py-stack-lg gap-stack-md max-w-7xl mx-auto">
+<!-- Links -->
+<div class="flex flex-wrap gap-x-8 gap-y-4">
+<a class="font-headline-lg text-headline-lg uppercase text-background hover:skew-x-2 transition-transform duration-200 text-secondary-fixed hover:text-primary-container" href="#">
+                    Github
+                </a>
+<a class="font-headline-lg text-headline-lg uppercase text-background hover:skew-x-2 transition-transform duration-200" href="#">
+                    LinkedIn
+                </a>
+<a class="font-headline-lg text-headline-lg uppercase text-background hover:skew-x-2 transition-transform duration-200" href="#">
+                    Source Code
+                </a>
+<a class="font-headline-lg text-headline-lg uppercase text-background hover:skew-x-2 transition-transform duration-200" href="#">
+                    Status
+                </a>
+</div>
+<!-- Brand Logo / Wordmark -->
+<div class="font-display-xl text-display-xl font-black text-secondary-fixed-dim block py-10 opacity-80 hover:opacity-100 transition-opacity uppercase tracking-tighter">
+                SERALATHAN
+            </div>
+<!-- Copyright -->
+<div class="w-full border-t-4 border-background pt-4 flex justify-between items-center text-background font-label-mono text-label-mono uppercase">
+<span>© 2024 SERALATHAN C A</span>
+<span class="material-symbols-outlined text-background">terminal</span>
+</div>
+</div>
+</footer>
+  <script src="../shared/site-nav.js"></script></body></html>
+
+

@@ -1,0 +1,302 @@
+﻿<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Seralathan Archive - Admin Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface": "#f9f9f9",
+                        "on-secondary-fixed": "#221b00",
+                        "primary-fixed": "#ffdad8",
+                        "on-primary-fixed": "#410006",
+                        "tertiary-fixed": "#e7deff",
+                        "on-secondary-fixed-variant": "#554500",
+                        "secondary-container": "#fdd73b",
+                        "on-primary-fixed-variant": "#8c1520",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#625595",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#dadada",
+                        "surface-container-low": "#f3f3f3",
+                        "primary-fixed-dim": "#ffb3b0",
+                        "on-primary": "#ffffff",
+                        "outline": "#8c706f",
+                        "primary-container": "#ff6b6b",
+                        "error": "#ba1a1a",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#a092d7",
+                        "surface-container": "#eeeeee",
+                        "surface-bright": "#f9f9f9",
+                        "on-tertiary-fixed": "#1e0e4e",
+                        "on-surface": "#1b1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#303030",
+                        "background": "#f9f9f9",
+                        "surface-tint": "#ae2f34",
+                        "tertiary-fixed-dim": "#ccbeff",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-background": "#1b1b1b",
+                        "on-tertiary-container": "#362967",
+                        "on-surface-variant": "#584140",
+                        "inverse-primary": "#ffb3b0",
+                        "secondary-fixed-dim": "#e8c426",
+                        "secondary": "#705d00",
+                        "surface-container-highest": "#e2e2e2",
+                        "primary": "#ae2f34",
+                        "surface-container-high": "#e8e8e8",
+                        "outline-variant": "#e0bfbd",
+                        "on-primary-container": "#6d0010",
+                        "secondary-fixed": "#ffe173",
+                        "on-tertiary-fixed-variant": "#4a3d7c",
+                        "on-secondary-container": "#715d00",
+                        "surface-variant": "#e2e2e2",
+                        "error-container": "#ffdad6"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "unit": "4px",
+                        "margin-desktop": "48px",
+                        "stack-md": "16px",
+                        "margin-mobile": "16px",
+                        "stack-sm": "8px",
+                        "stack-lg": "32px",
+                        "gutter": "24px"
+                    },
+                    fontFamily: {
+                        "display-xl": ["Space Grotesk"],
+                        "body-lg": ["Space Grotesk"],
+                        "label-bold": ["Space Grotesk"],
+                        "headline-lg-mobile": ["Space Grotesk"],
+                        "label-mono": ["Space Grotesk"],
+                        "headline-lg": ["Space Grotesk"],
+                        "headline-md": ["Space Grotesk"],
+                        "body-md": ["Space Grotesk"]
+                    },
+                    fontSize: {
+                        "display-xl": ["80px", { "lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.5", "fontWeight": "500" }],
+                        "label-bold": ["14px", { "lineHeight": "1.0", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.1", "fontWeight": "700" }],
+                        "label-mono": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .halftone-bg {
+            background-image: radial-gradient(circle, #000 1px, transparent 1.5px);
+            background-size: 20px 20px;
+        }
+        .grid-bg {
+            background-image: linear-gradient(to right, #000000 1px, transparent 1px), linear-gradient(to bottom, #000000 1px, transparent 1px);
+            background-size: 40px 40px;
+            opacity: 0.05;
+        }
+    </style>
+</head>
+<body class="bg-[#FFFDF5] text-on-background min-h-screen relative overflow-x-hidden font-body-md">
+<!-- Background Grid Texture -->
+<div class="fixed inset-0 grid-bg pointer-events-none z-0"></div>
+<!-- Decorative Corner Halftone -->
+<div class="fixed top-0 right-0 w-64 h-64 halftone-bg opacity-10 pointer-events-none z-0 transform rotate-12 translate-x-12 -translate-y-12"></div>
+<div class="fixed bottom-0 left-0 w-96 h-96 halftone-bg opacity-10 pointer-events-none z-0 transform -rotate-12 -translate-x-12 translate-y-12"></div>
+<!-- TopNavBar JSON Component -->
+<nav class="relative z-50 bg-background dark:bg-background docked full-width top-0 border-b-4 border-on-background dark:border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] flex justify-between items-center w-full px-gutter py-4 h-20 border-b-4 border-on-background">
+<div class="font-display-xl text-headline-md font-black uppercase tracking-tighter text-on-background dark:text-on-background">
+            SERALATHAN
+        </div>
+<div class="hidden md:flex gap-8 items-center font-headline-md text-headline-md">
+<a class="text-on-background dark:text-on-background font-bold hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none transition-all px-2 py-1" href="#">Archive</a>
+<a class="text-on-background dark:text-on-background font-bold hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none transition-all px-2 py-1" href="#">Experience</a>
+<a class="text-on-background dark:text-on-background font-bold hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none transition-all px-2 py-1" href="#">Projects</a>
+<a class="text-primary dark:text-primary-fixed-dim underline decoration-4 underline-offset-8 px-2 py-1" href="#">Admin</a>
+</div>
+<button class="bg-primary text-on-primary font-label-bold px-6 py-2 border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none transition-all">
+            Hire Me
+        </button>
+</nav>
+<div class="flex relative z-10 flex-col md:flex-row min-h-[calc(100vh-80px)]">
+<!-- Sidebar Navigation (Neo-Brutalist) -->
+<aside class="w-full md:w-64 bg-secondary-container border-r-4 border-b-4 md:border-b-0 border-on-background flex flex-col relative">
+<div class="p-gutter border-b-4 border-on-background bg-primary-container">
+<h2 class="font-headline-md text-headline-md font-black uppercase tracking-tighter">Control</h2>
+</div>
+<nav class="flex flex-col flex-1 p-4 gap-4 font-label-bold text-label-bold">
+<a class="flex items-center gap-3 p-3 bg-on-background text-background border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+                    DASHBOARD
+                </a>
+<a class="flex items-center gap-3 p-3 bg-surface text-on-background border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-transform hover:-translate-y-1 hover:bg-primary-fixed-dim active:translate-x-1 active:translate-y-1 active:shadow-none" href="#">
+<span class="material-symbols-outlined">article</span>
+                    ALL POSTS
+                </a>
+<a class="flex items-center gap-3 p-3 bg-surface text-on-background border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-transform hover:-translate-y-1 hover:bg-tertiary-fixed-dim active:translate-x-1 active:translate-y-1 active:shadow-none" href="#">
+<span class="material-symbols-outlined">perm_media</span>
+                    MEDIA
+                </a>
+<a class="flex items-center gap-3 p-3 bg-surface text-on-background border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-transform hover:-translate-y-1 hover:bg-secondary-fixed active:translate-x-1 active:translate-y-1 active:shadow-none" href="#">
+<span class="material-symbols-outlined">edit_document</span>
+                    DRAFTS
+                </a>
+<div class="mt-auto">
+<a class="flex items-center gap-3 p-3 bg-surface text-on-background border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none" href="#">
+<span class="material-symbols-outlined">settings</span>
+                        SETTINGS
+                    </a>
+</div>
+</nav>
+<!-- Decorative sticker -->
+<div class="absolute bottom-24 right-[-20px] bg-primary text-on-primary border-4 border-on-background font-label-bold px-3 py-1 transform rotate-12 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+                ADMIN USE ONLY
+            </div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 p-gutter md:p-margin-desktop flex flex-col gap-stack-lg">
+<!-- Header & Quick Action -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-stack-md border-b-8 border-on-background pb-8 relative">
+<div>
+<h1 class="font-display-xl text-display-xl font-black uppercase tracking-tighter transform -skew-x-2">Overview</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant bg-secondary-fixed inline-block px-2 border-2 border-on-background mt-2">Archive Analytics &amp; Operations</p>
+</div>
+<button class="bg-[#FFD93D] text-on-background font-headline-md text-headline-md font-black uppercase px-8 py-4 border-4 border-on-background shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-2 hover:bg-primary-container transition-transform active:translate-x-2 active:translate-y-2 active:shadow-none flex items-center gap-4 group">
+                    CREATE NEW POST
+                    <span class="material-symbols-outlined text-4xl group-hover:rotate-90 transition-transform">add_circle</span>
+</button>
+</div>
+<!-- Stats Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Stat Card 1 -->
+<div class="bg-surface border-4 border-on-background shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] p-6 transform hover:rotate-1 transition-transform relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-16 h-16 bg-primary-container border-l-4 border-b-4 border-on-background rounded-bl-full transform translate-x-8 -translate-y-8 group-hover:translate-x-0 group-hover:-translate-y-0 transition-transform"></div>
+<span class="font-label-mono text-label-mono uppercase bg-on-background text-background px-2 py-1 mb-4 inline-block">Total Posts</span>
+<div class="font-display-xl text-display-xl font-black mt-2">42</div>
+</div>
+<!-- Stat Card 2 -->
+<div class="bg-secondary-fixed border-4 border-on-background shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] p-6 transform -rotate-1 hover:rotate-0 transition-transform relative">
+<span class="font-label-mono text-label-mono uppercase bg-on-background text-background px-2 py-1 mb-4 inline-block">Drafts</span>
+<div class="font-display-xl text-display-xl font-black mt-2">5</div>
+<span class="material-symbols-outlined absolute bottom-4 right-4 text-4xl opacity-50">edit</span>
+</div>
+<!-- Stat Card 3 -->
+<div class="bg-tertiary-fixed-dim border-4 border-on-background shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] p-6 transform rotate-2 hover:rotate-0 transition-transform">
+<span class="font-label-mono text-label-mono uppercase bg-on-background text-background px-2 py-1 mb-4 inline-block">Media Uploads</span>
+<div class="font-display-xl text-display-xl font-black mt-2">128</div>
+<div class="mt-4 h-2 bg-on-background w-full relative border-y-2 border-on-background"><div class="absolute left-0 top-0 h-full bg-primary w-[70%]"></div></div>
+</div>
+<!-- Stat Card 4 -->
+<div class="bg-primary-fixed-dim border-4 border-on-background shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] p-6 transform -rotate-2 hover:rotate-0 transition-transform">
+<span class="font-label-mono text-label-mono uppercase bg-on-background text-background px-2 py-1 mb-4 inline-block">Site Views</span>
+<div class="font-display-xl text-display-xl font-black mt-2">1.2k</div>
+<span class="material-symbols-outlined absolute top-4 right-4 text-4xl">visibility</span>
+</div>
+</div>
+<!-- Recent Activity Table Section -->
+<div class="mt-stack-lg flex flex-col gap-stack-md">
+<div class="flex items-center gap-4">
+<h3 class="font-headline-md text-headline-md font-black uppercase bg-on-background text-background px-4 py-2 transform -skew-x-6 inline-block">Recent Activity</h3>
+<div class="flex-1 border-t-8 border-on-background border-dashed"></div>
+</div>
+<div class="bg-surface border-4 border-on-background shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-secondary-container border-b-4 border-on-background font-label-bold text-label-bold uppercase">
+<th class="p-4 border-r-4 border-on-background">Title</th>
+<th class="p-4 border-r-4 border-on-background">Status</th>
+<th class="p-4 border-r-4 border-on-background hidden sm:table-cell">Date</th>
+<th class="p-4">Actions</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md">
+<tr class="border-b-4 border-on-background hover:bg-surface-container-high transition-colors">
+<td class="p-4 border-r-4 border-on-background font-bold">Neo-Brutalism in Web Design</td>
+<td class="p-4 border-r-4 border-on-background">
+<span class="bg-tertiary-fixed-dim border-2 border-on-background px-2 py-1 font-label-mono text-label-mono font-bold inline-block transform -rotate-2">PUBLISHED</span>
+</td>
+<td class="p-4 border-r-4 border-on-background hidden sm:table-cell font-label-mono text-label-mono">Oct 24, 2023</td>
+<td class="p-4 flex gap-2">
+<button class="bg-secondary-fixed border-2 border-on-background p-2 shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] active:translate-x-1 active:translate-y-1 active:shadow-none hover:bg-primary-container transition-all">
+<span class="material-symbols-outlined text-sm">edit</span>
+</button>
+<button class="bg-primary-container border-2 border-on-background p-2 shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] active:translate-x-1 active:translate-y-1 active:shadow-none hover:bg-error transition-all">
+<span class="material-symbols-outlined text-sm">delete</span>
+</button>
+</td>
+</tr>
+<tr class="border-b-4 border-on-background hover:bg-surface-container-high transition-colors">
+<td class="p-4 border-r-4 border-on-background font-bold">The Dying Art of Zine Culture</td>
+<td class="p-4 border-r-4 border-on-background">
+<span class="bg-primary-fixed border-2 border-on-background px-2 py-1 font-label-mono text-label-mono font-bold inline-block transform rotate-1">FEATURED</span>
+</td>
+<td class="p-4 border-r-4 border-on-background hidden sm:table-cell font-label-mono text-label-mono">Oct 20, 2023</td>
+<td class="p-4 flex gap-2">
+<button class="bg-secondary-fixed border-2 border-on-background p-2 shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] active:translate-x-1 active:translate-y-1 active:shadow-none hover:bg-primary-container transition-all">
+<span class="material-symbols-outlined text-sm">edit</span>
+</button>
+<button class="bg-primary-container border-2 border-on-background p-2 shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] active:translate-x-1 active:translate-y-1 active:shadow-none hover:bg-error transition-all">
+<span class="material-symbols-outlined text-sm">delete</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-high transition-colors">
+<td class="p-4 border-r-4 border-on-background font-bold text-on-surface-variant italic">Draft: Upcoming Projects 2024</td>
+<td class="p-4 border-r-4 border-on-background">
+<span class="bg-surface-dim border-2 border-on-background border-dashed px-2 py-1 font-label-mono text-label-mono font-bold inline-block">DRAFT</span>
+</td>
+<td class="p-4 border-r-4 border-on-background hidden sm:table-cell font-label-mono text-label-mono">Oct 18, 2023</td>
+<td class="p-4 flex gap-2">
+<button class="bg-secondary-fixed border-2 border-on-background p-2 shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] active:translate-x-1 active:translate-y-1 active:shadow-none hover:bg-primary-container transition-all">
+<span class="material-symbols-outlined text-sm">edit</span>
+</button>
+<button class="bg-primary-container border-2 border-on-background p-2 shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] active:translate-x-1 active:translate-y-1 active:shadow-none hover:bg-error transition-all">
+<span class="material-symbols-outlined text-sm">delete</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Footer JSON Component -->
+<footer class="relative z-50 bg-on-background dark:bg-on-background text-background dark:text-background font-headline-lg text-headline-lg uppercase full-width border-t-8 border-on-background bg-on-background text-background flex flex-col items-start w-full px-gutter py-stack-lg gap-stack-md transition-all duration-200">
+<div class="w-full flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+<div class="font-display-xl text-display-xl font-black text-secondary-fixed-dim block py-10">
+                SERALATHAN
+            </div>
+<div class="flex flex-col md:flex-row gap-6 font-headline-md text-headline-md">
+<a class="text-background hover:skew-x-2 transition-transform" href="#">Github</a>
+<a class="text-background hover:skew-x-2 transition-transform" href="#">LinkedIn</a>
+<a class="text-background hover:skew-x-2 transition-transform" href="#">Source Code</a>
+<a class="text-background hover:skew-x-2 transition-transform" href="#">Status</a>
+</div>
+</div>
+<div class="w-full border-t-4 border-background pt-8 font-label-mono text-label-mono tracking-widest flex justify-between items-center">
+<span>© 2024 SERALATHAN C A</span>
+<span class="material-symbols-outlined text-4xl animate-pulse">fingerprint</span>
+</div>
+</footer>
+  <script src="../shared/site-nav.js"></script></body></html>
+
+

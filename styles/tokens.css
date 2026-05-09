@@ -1,0 +1,11 @@
+:root {
+  --webport-paper: #fffdf5;
+  --webport-ink: #111111;
+  --webport-primary: #ae2f34;
+  --webport-primary-bright: #ff6b6b;
+  --webport-secondary: #fdd73b;
+  --webport-tertiary: #a092d7;
+  --webport-border: 4px solid var(--webport-ink);
+  --webport-shadow-sm: 4px 4px 0 #000;
+  --webport-shadow-lg: 8px 8px 0 #000;
+}

@@ -1,0 +1,163 @@
+﻿<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Access</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#705d00",
+                        "outline-variant": "#e0bfbd",
+                        "on-tertiary-fixed-variant": "#4a3d7c",
+                        "surface-container": "#eeeeee",
+                        "surface-container-low": "#f3f3f3",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#221b00",
+                        "tertiary": "#625595",
+                        "on-tertiary-container": "#362967",
+                        "tertiary-fixed": "#e7deff",
+                        "on-error": "#ffffff",
+                        "on-background": "#1b1b1b",
+                        "surface-dim": "#dadada",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-tint": "#ae2f34",
+                        "inverse-primary": "#ffb3b0",
+                        "primary": "#ae2f34",
+                        "outline": "#8c706f",
+                        "on-primary-container": "#6d0010",
+                        "surface-variant": "#e2e2e2",
+                        "primary-fixed-dim": "#ffb3b0",
+                        "on-secondary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed": "#410006",
+                        "on-surface-variant": "#584140",
+                        "on-secondary-fixed-variant": "#554500",
+                        "surface": "#f9f9f9",
+                        "primary-fixed": "#ffdad8",
+                        "surface-bright": "#f9f9f9",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#e8e8e8",
+                        "on-tertiary-fixed": "#1e0e4e",
+                        "secondary-container": "#fdd73b",
+                        "on-primary-fixed-variant": "#8c1520",
+                        "tertiary-container": "#a092d7",
+                        "on-surface": "#1b1b1b",
+                        "inverse-on-surface": "#f1f1f1",
+                        "background": "#f9f9f9",
+                        "tertiary-fixed-dim": "#ccbeff",
+                        "secondary-fixed-dim": "#e8c426",
+                        "inverse-surface": "#303030",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#ff6b6b",
+                        "secondary-fixed": "#ffe173",
+                        "on-secondary-container": "#715d00",
+                        "error": "#ba1a1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "16px",
+                        "stack-lg": "32px",
+                        "gutter": "24px",
+                        "unit": "4px",
+                        "margin-mobile": "16px",
+                        "stack-sm": "8px",
+                        "margin-desktop": "48px"
+                    },
+                    "fontFamily": {
+                        "display-xl": ["Space Grotesk"],
+                        "label-bold": ["Space Grotesk"],
+                        "headline-lg": ["Space Grotesk"],
+                        "body-lg": ["Space Grotesk"],
+                        "label-mono": ["Space Grotesk"],
+                        "headline-lg-mobile": ["Space Grotesk"],
+                        "headline-md": ["Space Grotesk"],
+                        "body-md": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "display-xl": ["80px", { "lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                        "label-bold": ["14px", { "lineHeight": "1.0", "fontWeight": "700" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.5", "fontWeight": "500" }],
+                        "label-mono": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.1", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .brutal-dot-grid {
+            background-image: radial-gradient(#1b1b1b 1px, transparent 1px);
+            background-size: 20px 20px;
+            opacity: 0.15;
+        }
+        /* Custom reset for input focus to match brutalist style */
+        input:focus {
+            box-shadow: none !important;
+            border-color: #1b1b1b !important;
+        }
+    </style>
+</head>
+<body class="bg-surface min-h-screen flex items-center justify-center p-margin-mobile relative overflow-hidden font-body-md text-body-md text-on-background">
+<!-- Background Texture -->
+<div class="absolute inset-0 brutal-dot-grid pointer-events-none"></div>
+<!-- Centered Content Wrapper -->
+<div class="relative w-full max-w-lg z-10">
+<!-- Background Shadow Block for extreme depth -->
+<div class="absolute inset-0 bg-secondary-container border-4 border-on-background translate-x-stack-sm translate-y-stack-sm hidden md:block"></div>
+<!-- Main Login Card -->
+<main class="relative bg-surface-container-lowest border-4 border-on-background p-margin-mobile md:p-margin-desktop shadow-[8px_8px_0px_0px_#1b1b1b] flex flex-col gap-stack-lg -rotate-1 hover:rotate-0 transition-transform duration-300">
+<!-- Header Section -->
+<header class="border-b-4 border-on-background pb-stack-sm">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg uppercase text-on-background break-words">ADMIN ACCESS</h1>
+</header>
+<!-- Form Section -->
+<form action="#" class="flex flex-col gap-stack-md" method="POST">
+<!-- Username Input Group -->
+<div class="flex flex-col gap-unit relative">
+<label class="font-label-bold text-label-bold uppercase text-on-background bg-secondary-container self-start px-2 py-1 border-2 border-on-background -mb-3 relative z-10 ml-2" for="username">USERNAME</label>
+<input class="w-full border-4 border-on-background bg-surface px-stack-sm pt-stack-md pb-stack-sm font-body-lg text-body-lg text-on-background focus:bg-secondary-container focus:outline-none transition-colors rounded-none placeholder-surface-dim" id="username" name="username" required="" type="text"/>
+</div>
+<!-- Passphrase Input Group -->
+<div class="flex flex-col gap-unit relative mt-stack-sm">
+<label class="font-label-bold text-label-bold uppercase text-on-background bg-primary-container text-on-background self-start px-2 py-1 border-2 border-on-background -mb-3 relative z-10 ml-2" for="passphrase">PASSPHRASE</label>
+<input class="w-full border-4 border-on-background bg-surface px-stack-sm pt-stack-md pb-stack-sm font-body-lg text-body-lg text-on-background focus:bg-primary-container focus:outline-none transition-colors rounded-none placeholder-surface-dim" id="passphrase" name="passphrase" required="" type="password"/>
+</div>
+<!-- Actions Section -->
+<div class="flex flex-col gap-stack-sm mt-stack-lg">
+<button class="w-full bg-secondary-container border-4 border-on-background py-stack-sm px-stack-md font-headline-md text-headline-md uppercase text-on-background shadow-[4px_4px_0px_0px_#1b1b1b] hover:bg-primary-container hover:translate-x-1 hover:translate-y-1 hover:shadow-none active:translate-x-1 active:translate-y-1 active:shadow-none transition-all cursor-pointer" type="submit">
+                        SIGN IN
+                    </button>
+<div class="flex justify-end mt-stack-sm">
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary underline decoration-2 underline-offset-4 uppercase transition-colors" href="#">
+                            FORGOT ACCESS?
+                        </a>
+</div>
+</div>
+</form>
+<!-- Decorative Tape/Sticker Element -->
+<div class="absolute -top-4 -right-4 bg-primary text-on-primary border-4 border-on-background font-label-mono text-label-mono px-2 py-1 rotate-6 shadow-[2px_2px_0px_0px_#1b1b1b] pointer-events-none">
+                RESTRICTED
+            </div>
+</main>
+</div>
+  <script src="../shared/site-nav.js"></script></body></html>
+

@@ -1,0 +1,262 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Project Showcase</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#ffe173",
+                        "on-secondary-container": "#715d00",
+                        "on-tertiary-fixed-variant": "#4a3d7c",
+                        "surface-variant": "#e2e2e2",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#362967",
+                        "on-background": "#1b1b1b",
+                        "inverse-on-surface": "#f1f1f1",
+                        "inverse-primary": "#ffb3b0",
+                        "on-surface-variant": "#584140",
+                        "surface-container-highest": "#e2e2e2",
+                        "secondary": "#705d00",
+                        "secondary-fixed-dim": "#e8c426",
+                        "outline-variant": "#e0bfbd",
+                        "on-primary-container": "#6d0010",
+                        "surface-container-high": "#e8e8e8",
+                        "primary": "#ae2f34",
+                        "on-primary": "#ffffff",
+                        "primary-fixed-dim": "#ffb3b0",
+                        "surface-dim": "#dadada",
+                        "surface-container-low": "#f3f3f3",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#ff6b6b",
+                        "error": "#ba1a1a",
+                        "outline": "#8c706f",
+                        "on-surface": "#1b1b1b",
+                        "on-tertiary-fixed": "#1e0e4e",
+                        "surface-bright": "#f9f9f9",
+                        "surface-container": "#eeeeee",
+                        "tertiary-container": "#a092d7",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#ccbeff",
+                        "surface-tint": "#ae2f34",
+                        "inverse-surface": "#303030",
+                        "background": "#f9f9f9",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#410006",
+                        "primary-fixed": "#ffdad8",
+                        "surface": "#f9f9f9",
+                        "on-secondary-fixed": "#221b00",
+                        "tertiary-fixed": "#e7deff",
+                        "secondary-container": "#fdd73b",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed-variant": "#8c1520",
+                        "on-secondary-fixed-variant": "#554500",
+                        "tertiary": "#625595"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "stack-lg": "32px",
+                        "stack-sm": "8px",
+                        "margin-mobile": "16px",
+                        "stack-md": "16px",
+                        "margin-desktop": "48px",
+                        "unit": "4px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Space Grotesk"],
+                        "label-bold": ["Space Grotesk"],
+                        "body-lg": ["Space Grotesk"],
+                        "display-xl": ["Space Grotesk"],
+                        "headline-md": ["Space Grotesk"],
+                        "body-md": ["Space Grotesk"],
+                        "headline-lg": ["Space Grotesk"],
+                        "label-mono": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.1", "fontWeight": "700"}],
+                        "label-bold": ["14px", {"lineHeight": "1.0", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                        "display-xl": ["80px", {"lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                        "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-mono": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #f9f9f9;
+            background-image: radial-gradient(#1b1b1b 1px, transparent 0);
+            background-size: 20px 20px;
+        }
+        .neo-shadow {
+            box-shadow: 8px 8px 0px 0px rgba(0,0,0,1);
+        }
+        .neo-shadow-sm {
+            box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+        }
+        .neo-button:active {
+            transform: translate(4px, 4px);
+            box-shadow: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col selection:bg-primary-container selection:text-on-background">
+<!-- TopNavBar -->
+<nav class="bg-background dark:bg-background docked full-width top-0 border-b-4 border-on-background dark:border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] z-50 sticky">
+<div class="flex justify-between items-center w-full px-gutter py-4 h-20 max-w-7xl mx-auto">
+<div class="font-display-xl text-headline-md font-black uppercase tracking-tighter text-on-background dark:text-on-background">SERALATHAN</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-background dark:text-on-background font-bold hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none font-headline-md text-headline-md text-sm px-2 py-1 border-2 border-transparent hover:border-on-background hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]" href="#">Archive</a>
+<a class="text-on-background dark:text-on-background font-bold hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none font-headline-md text-headline-md text-sm px-2 py-1 border-2 border-transparent hover:border-on-background hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]" href="#">Experience</a>
+<a class="text-primary dark:text-primary-fixed-dim underline decoration-4 underline-offset-8 font-headline-md text-headline-md text-sm px-2 py-1" href="#">Projects</a>
+<a class="text-on-background dark:text-on-background font-bold hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none font-headline-md text-headline-md text-sm px-2 py-1 border-2 border-transparent hover:border-on-background hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]" href="#">Admin</a>
+</div>
+<button class="hidden md:flex border-4 border-on-background bg-primary-container text-on-background px-6 py-2 font-label-bold text-label-bold uppercase neo-shadow-sm neo-button transition-all">
+                Hire Me
+            </button>
+<button class="md:hidden border-4 border-on-background bg-secondary-container p-2 neo-shadow-sm neo-button">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">menu</span>
+</button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-7xl mx-auto px-gutter py-margin-desktop">
+<!-- Header Section -->
+<header class="mb-20 rotate-[-1deg] inline-block border-4 border-on-background bg-surface-container-highest p-8 neo-shadow relative z-10">
+<h1 class="font-display-xl text-display-xl uppercase bg-primary-container text-on-background px-4 py-2 border-4 border-on-background neo-shadow-sm inline-block -ml-12 -mt-12 mb-6">Selected</h1>
+<h1 class="font-display-xl text-display-xl uppercase bg-secondary-container text-on-background px-4 py-2 border-4 border-on-background neo-shadow-sm inline-block mb-6 ml-8">Works</h1>
+<p class="font-body-lg text-body-lg max-w-2xl mt-4 border-l-8 border-primary pl-4">A collection of technical deep dives, system architectures, and raw code solutions engineered for impact. No fluff, just mechanics.</p>
+</header>
+<!-- Projects Grid - Asymmetrical Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-stack-lg relative">
+<!-- Project 1: MCP for GE Healthcare (Spans full width top, large feature) -->
+<article class="md:col-span-12 border-4 border-on-background bg-background neo-shadow group relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiPgo8cmVjdCB3aWR0aD0iOCIgaGVpZ2h0PSI4IiBmaWxsPSIjZmZmIiAvPgo8Y2lyY2xlIGN4PSIyIiBjeT0iMiIgcj0iMSIgZmlsbD0iIzAwMCIgLz4KPC9zdmc+')] pointer-events-none"></div>
+<div class="flex flex-col md:flex-row h-full relative z-10">
+<div class="md:w-1/2 p-8 flex flex-col justify-between border-b-4 md:border-b-0 md:border-r-4 border-on-background bg-secondary-container">
+<div>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="border-2 border-on-background bg-background px-3 py-1 font-label-mono text-label-mono uppercase font-bold">Team Lead</span>
+<span class="border-2 border-on-background bg-primary-container text-on-background px-3 py-1 font-label-mono text-label-mono uppercase font-bold">Architecture</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg mb-4 bg-background inline-block px-2 border-4 border-on-background neo-shadow-sm">MCP for GE Healthcare</h2>
+<p class="font-body-md text-body-md mb-6 bg-surface-bright p-4 border-2 border-on-background">Spearheaded the development of a Mission Critical Platform designed to process high-throughput medical telemetry. Architected a resilient microservices backend ensuring 99.999% uptime for life-critical monitoring systems, navigating complex regulatory compliance landscapes.</p>
+</div>
+<div class="mt-8">
+<h3 class="font-label-bold text-label-bold uppercase mb-2 border-b-4 border-on-background inline-block">Tech Stack</h3>
+<div class="flex flex-wrap gap-2 mt-4">
+<span class="bg-surface-variant border-2 border-on-background px-2 py-1 font-label-mono text-label-mono">Java/Spring Boot</span>
+<span class="bg-surface-variant border-2 border-on-background px-2 py-1 font-label-mono text-label-mono">Kafka</span>
+<span class="bg-surface-variant border-2 border-on-background px-2 py-1 font-label-mono text-label-mono">Kubernetes</span>
+<span class="bg-surface-variant border-2 border-on-background px-2 py-1 font-label-mono text-label-mono">PostgreSQL</span>
+</div>
+</div>
+</div>
+<div class="md:w-1/2 p-8 flex flex-col justify-center items-center bg-surface-container relative">
+<img alt="GE Healthcare Project Interface" class="w-full h-auto border-4 border-on-background neo-shadow-sm -rotate-2 hover:rotate-0 transition-transform duration-300" data-alt="A highly stylized, neo-brutalist digital dashboard displaying medical telemetry data. The interface features high-contrast black borders, stark red and yellow alert states, and a raw, mechanical aesthetic. It looks like a high-tech, printed technical blueprint merged with a modern web application, completely avoiding soft curves or gradients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5xH1eoz8xXzs7ra4h30F1YF8_RwZT9LS4rEqqPuFfw7wFa02snZS-plrF4H5TgQ-SZyZcqo3TRFCiG-XW453VnAYsLU-Bbwelh8rXRbgTngWF9NBaIgQ_tOkp9orpU3GVRfJCn-TNcKtuRrO-2fvmR6LgC7qoSgVy8hVyQ-9adYiUFpvNiLpNyNKTwxGH9UoqWy_Cqt-QSpDuxrQJZXEoWu-zgyAubeEwUAmldyYsR1WL13pvKRfgSYNvQJ-emyQ4WleeQSCnbn1v"/>
+<div class="absolute bottom-8 right-8 flex gap-4">
+<a class="border-4 border-on-background bg-primary text-on-primary px-6 py-3 font-label-bold text-label-bold uppercase neo-shadow-sm neo-button flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-xl">open_in_new</span>
+                                Live Demo
+                            </a>
+</div>
+</div>
+</div>
+</article>
+<!-- Project 2: Medical Report Document Analyzer (Left column, narrower) -->
+<article class="md:col-span-5 border-4 border-on-background bg-primary-container text-on-background neo-shadow p-6 flex flex-col rotate-1 relative z-20">
+<div class="absolute -top-4 -left-4 bg-secondary-fixed text-on-background border-4 border-on-background w-12 h-12 flex items-center justify-center neo-shadow-sm z-30 font-display-xl text-3xl">02</div>
+<div class="mb-4">
+<img alt="Document Analyzer Pipeline" class="w-full h-48 object-cover border-4 border-on-background neo-shadow-sm filter grayscale contrast-125 group-hover:grayscale-0 transition-all" data-alt="A high-contrast, schematic visualization of a document parsing pipeline in a neo-brutalist style. Abstract shapes representing paper documents are processed through mechanical-looking digital nodes with thick black outlines, stark yellow and red accents, and harsh black shadows on a cream grid background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOkHjyGUUW804ciBxAnqt75yfERChGRSO2EiqAaZdkhP3eaZYTX6ssGzXfM9s-5pWJ39JLgG-8Xj2JFkbWkiU4fmzrq9gHZ3WZ13_Vonwg-4WHb10JI8XLVWl5Hzqsb8dkUo2Kovxbpr5qGQKgkstdNbM5mRCXIg8DKxPRiBrtJamCSXQ3A1geGP_OaTq3UbCYPIIXfWndCX-ws4en0GVpvyBkHA-XaLYHGJG-GLVVJBIZ8mOPS69VFhpro-zlzNBbPezHtcwJfIsZ"/>
+</div>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="border-2 border-on-background bg-background px-2 py-1 font-label-mono text-label-mono uppercase font-bold text-xs">ML Engineer</span>
+</div>
+<h2 class="font-headline-md text-headline-md mb-4 bg-background text-on-background inline-block px-2 border-2 border-on-background">Medical Doc Analyzer</h2>
+<p class="font-body-md text-body-md mb-6 flex-grow bg-surface-bright/50 p-4 border-2 border-on-background">Engineered an NLP pipeline utilizing fine-tuned transformer models to extract structured diagnostic data from unstructured clinical notes. Reduced manual data entry errors by 87% and integrated seamlessly with legacy EHR systems.</p>
+<div class="border-t-4 border-on-background pt-4 mt-auto">
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="bg-background border-2 border-on-background px-2 py-1 font-label-mono text-label-mono text-xs">Python</span>
+<span class="bg-background border-2 border-on-background px-2 py-1 font-label-mono text-label-mono text-xs">PyTorch</span>
+<span class="bg-background border-2 border-on-background px-2 py-1 font-label-mono text-label-mono text-xs">FastAPI</span>
+</div>
+<a class="w-full border-4 border-on-background bg-background text-on-background px-4 py-2 font-label-bold text-label-bold uppercase neo-shadow-sm neo-button flex items-center justify-center gap-2" href="#">
+<span class="material-symbols-outlined">code</span>
+                        View Repository
+                    </a>
+</div>
+</article>
+<!-- Project 3: Student Feedback System (Right column, wider) -->
+<article class="md:col-span-7 border-4 border-on-background bg-background neo-shadow p-8 flex flex-col justify-between -rotate-1 relative z-10 mt-8 md:mt-0">
+<div class="flex justify-between items-start mb-6">
+<h2 class="font-headline-md text-headline-md max-w-md uppercase">Student Feedback System v2.0</h2>
+<span class="border-4 border-on-background bg-secondary-container px-3 py-2 font-label-mono text-label-mono uppercase font-bold neo-shadow-sm">Full-Stack</span>
+</div>
+<div class="bg-surface-variant border-4 border-on-background p-6 mb-8 relative">
+<div class="absolute -right-4 -top-4 bg-primary text-on-primary border-4 border-on-background px-2 py-1 font-label-bold rotate-6 neo-shadow-sm">IMPACT</div>
+<p class="font-body-md text-body-md">A real-time analytics dashboard aggregating student feedback across university departments. Implemented sentiment analysis to flag urgent issues and designed a high-contrast administrative interface that replaced a chaotic Excel workflow.</p>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="border-2 border-on-background p-4 bg-surface-bright">
+<div class="font-display-xl text-4xl mb-1 text-primary">15k+</div>
+<div class="font-label-mono text-label-mono uppercase">Active Users</div>
+</div>
+<div class="border-2 border-on-background p-4 bg-surface-bright">
+<div class="font-display-xl text-4xl mb-1 text-secondary">1.2M</div>
+<div class="font-label-mono text-label-mono uppercase">Records Parsed</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row justify-between items-center border-t-4 border-dashed border-on-background pt-6">
+<div class="flex flex-wrap gap-2 mb-4 sm:mb-0">
+<span class="bg-primary-container border-2 border-on-background px-2 py-1 font-label-mono text-label-mono text-xs font-bold">React</span>
+<span class="bg-primary-container border-2 border-on-background px-2 py-1 font-label-mono text-label-mono text-xs font-bold">Node.js</span>
+<span class="bg-primary-container border-2 border-on-background px-2 py-1 font-label-mono text-label-mono text-xs font-bold">GraphQL</span>
+</div>
+<div class="flex gap-4 w-full sm:w-auto">
+<a aria-label="GitHub" class="flex-1 sm:flex-none border-4 border-on-background bg-surface-variant text-on-background p-2 neo-shadow-sm neo-button flex items-center justify-center" href="#">
+<span class="material-symbols-outlined">folder_open</span>
+</a>
+<a class="flex-1 sm:flex-none border-4 border-on-background bg-secondary-container text-on-background px-6 py-2 font-label-bold text-label-bold uppercase neo-shadow-sm neo-button flex items-center justify-center gap-2" href="#">
+<span class="material-symbols-outlined">visibility</span>
+                            Explore
+                        </a>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- Footer -->
+<footer class="full-width border-t-8 border-on-background bg-on-background dark:bg-on-background text-background dark:text-background font-headline-lg text-headline-lg uppercase flex flex-col items-start w-full px-gutter py-stack-lg gap-stack-md mt-20">
+<div class="font-display-xl text-display-xl font-black text-secondary-fixed-dim block py-10">SERALATHAN</div>
+<div class="flex flex-wrap gap-8 mb-8">
+<a class="text-background hover:text-primary-container hover:skew-x-2 transition-transform duration-200" href="#">Github</a>
+<a class="text-background hover:text-primary-container hover:skew-x-2 transition-transform duration-200" href="#">LinkedIn</a>
+<a class="text-background hover:text-primary-container hover:skew-x-2 transition-transform duration-200" href="#">Source Code</a>
+<a class="text-background hover:text-primary-container hover:skew-x-2 transition-transform duration-200" href="#">Status</a>
+</div>
+<div class="font-label-mono text-sm tracking-widest text-surface-variant border-t-2 border-surface-variant/30 pt-8 w-full">
+            © 2024 SERALATHAN C A
+        </div>
+</footer>
+  <script src="../shared/site-nav.js"></script></body></html>
+
+

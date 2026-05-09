@@ -1,0 +1,229 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NEON VOID - Project Case Study</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#303030",
+                    "tertiary-fixed": "#e7deff",
+                    "secondary-container": "#fdd73b",
+                    "on-tertiary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface-container-high": "#e8e8e8",
+                    "on-surface": "#1b1b1b",
+                    "primary": "#ae2f34",
+                    "error": "#ba1a1a",
+                    "primary-fixed-dim": "#ffb3b0",
+                    "primary-fixed": "#ffdad8",
+                    "on-secondary-fixed": "#221b00",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed-variant": "#554500",
+                    "tertiary-fixed-dim": "#ccbeff",
+                    "on-tertiary-container": "#362967",
+                    "surface-variant": "#e2e2e2",
+                    "outline-variant": "#e0bfbd",
+                    "secondary": "#705d00",
+                    "surface-container-low": "#f3f3f3",
+                    "on-tertiary-fixed-variant": "#4a3d7c",
+                    "inverse-on-surface": "#f1f1f1",
+                    "surface-container": "#eeeeee",
+                    "secondary-fixed-dim": "#e8c426",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed-variant": "#8c1520",
+                    "on-secondary-container": "#715d00",
+                    "primary-container": "#ff6b6b",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed": "#410006",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#1e0e4e",
+                    "surface-dim": "#dadada",
+                    "on-primary-container": "#6d0010",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#f9f9f9",
+                    "surface": "#f9f9f9",
+                    "secondary-fixed": "#ffe173",
+                    "surface-tint": "#ae2f34",
+                    "inverse-primary": "#ffb3b0",
+                    "tertiary": "#625595",
+                    "tertiary-container": "#a092d7",
+                    "outline": "#8c706f",
+                    "on-surface-variant": "#584140",
+                    "on-background": "#1b1b1b",
+                    "background": "#f9f9f9",
+                    "surface-container-highest": "#e2e2e2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "4px",
+                    "margin-mobile": "16px",
+                    "stack-sm": "8px",
+                    "margin-desktop": "48px",
+                    "stack-md": "16px",
+                    "stack-lg": "32px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Space Grotesk"],
+                    "headline-lg": ["Space Grotesk"],
+                    "body-md": ["Space Grotesk"],
+                    "headline-lg-mobile": ["Space Grotesk"],
+                    "body-lg": ["Space Grotesk"],
+                    "label-mono": ["Space Grotesk"],
+                    "label-bold": ["Space Grotesk"],
+                    "display-xl": ["Space Grotesk"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.1", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                    "label-mono": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "400"}],
+                    "label-bold": ["14px", {"lineHeight": "1.0", "fontWeight": "700"}],
+                    "display-xl": ["80px", {"lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "700"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .dot-grid {
+            background-image: radial-gradient(var(--tw-colors-on-background) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .outline-text {
+            -webkit-text-stroke: 2px var(--tw-colors-on-background);
+            color: transparent;
+        }
+        .hard-shadow {
+            box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+        }
+        .hard-shadow-lg {
+            box-shadow: 8px 8px 0px 0px rgba(0,0,0,1);
+        }
+        .brutal-btn:active {
+            transform: translate(4px, 4px);
+            box-shadow: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md dot-grid min-h-screen">
+<!-- TopNavBar -->
+<nav class="flex justify-between items-center w-full px-gutter py-4 h-20 bg-background dark:bg-background docked full-width top-0 border-b-4 border-on-background dark:border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] sticky z-50">
+<div class="font-display-xl text-headline-md font-black uppercase tracking-tighter text-on-background dark:text-on-background">SERALATHAN</div>
+<div class="hidden md:flex gap-gutter">
+<a class="text-on-background dark:text-on-background font-bold hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 px-2 py-1" href="#">Archive</a>
+<a class="text-on-background dark:text-on-background font-bold hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 px-2 py-1" href="#">Experience</a>
+<a class="text-primary dark:text-primary-fixed-dim underline decoration-4 underline-offset-8 px-2 py-1" href="#">Projects</a>
+<a class="text-on-background dark:text-on-background font-bold hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 px-2 py-1" href="#">Admin</a>
+</div>
+<button class="border-4 border-on-background bg-primary-container text-on-primary-container px-4 py-2 font-label-bold hard-shadow brutal-btn transition-all">Hire Me</button>
+</nav>
+<!-- Main Content Canvas -->
+<main class="w-full max-w-[1440px] mx-auto overflow-hidden">
+<!-- Hero Section -->
+<header class="w-full border-b-8 border-on-background bg-secondary-container relative flex flex-col justify-end min-h-[614px] p-margin-desktop overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover mix-blend-luminosity opacity-40 grayscale" data-alt="A massive, high-contrast, glitch-art inspired hero image. Deep shadows and sharp, jagged digital artifacts cut across a monochromatic landscape. A rebellious, raw punk aesthetic dominates, with thick, gritty textures and asymmetrical composition echoing a DIY zine. The lighting is harsh and theatrical, prioritizing pure blacks against stark whites to align with a neo-brutalist UI style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAtiIq4vnQ4rONq0h3kB6vpu0StEclCbPj8PykNYnneE50k9fUAO2UMPI4qGaRd51XMrLwm4KPkswU2ntrcBpc-CKn5WZWqb1-KewZcklqjFipBp9pJOZf_UaktIOg5zXZB0aFbgCXFzTHI_h79k1uYUb7ohX2Txfx4nDQQGP67_97xnPD0ZL4yQUVzkmN7OUcJTBHvDv1TvHj-tc_NlbKptAelDknzQ1EU7M48kBcVSFPe-N3GO96fTsRaCpl-tsEgsB9fD2h_oOt"/>
+</div>
+<div class="relative z-10 w-full max-w-[1000px] bg-background border-4 border-on-background p-stack-lg hard-shadow-lg -rotate-1">
+<p class="font-label-mono uppercase tracking-widest text-primary mb-stack-sm">Case File #042</p>
+<h1 class="font-display-xl text-display-xl uppercase leading-none break-words mb-stack-md">NEON VOID</h1>
+<p class="font-body-lg text-on-surface-variant max-w-2xl">A chaotic exploration of underground digital identities, rejecting corporate symmetry for raw, unfiltered expression.</p>
+</div>
+</header>
+<!-- Project Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter p-margin-desktop">
+<!-- Main Content Area -->
+<div class="md:col-span-8 flex flex-col gap-stack-lg">
+<!-- The Problem -->
+<section class="bg-surface-container border-4 border-on-background p-stack-lg hard-shadow rotate-1 relative z-10">
+<h2 class="font-headline-lg text-headline-lg outline-text mb-stack-md">THE PROBLEM</h2>
+<div class="w-full h-2 bg-on-background mb-stack-md"></div>
+<p class="font-body-lg mb-stack-md">The web has become a sanitized mall of rounded corners and soft shadows. 'NEON VOID' was commissioned by an underground music collective who felt alienated by modern SaaS aesthetics. They needed a platform that felt like a basement showâ€”loud, unpredictable, and technically sound.</p>
+<p class="font-body-md">We needed to build a robust content management system that looked like it was held together by duct tape and sheer will, without actually breaking down under heavy traffic.</p>
+</section>
+<!-- Visual Break / Image -->
+<section class="w-full border-4 border-on-background hard-shadow-lg overflow-hidden -rotate-2">
+<img class="w-full h-[400px] object-cover grayscale contrast-150" data-alt="A chaotic, abstract composition mimicking torn paper collages and mechanical blueprints. High-contrast pure black lines intersect with harsh white spaces. The texture is gritty, reminiscent of cheap photocopies and underground punk zines. Asymmetrical tension is built through overlapping shapes and a complete lack of centering, perfectly fitting a raw, neo-brutalist design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiDUd-6JvFTvrUKm7z002VHmC7o_BGVuv506qsPCDfIbtyOWB8kHyynkyolI6f_FgCAEXM24pgEJnK2v2_HbOG7YGkfqFWSQYcoKYYqXJsJ3C-Q126x1qR4tDoGzx8DLT1LeS3fo0ZUgimeMBKWsFwLDvMGFnaB3q5dX5X_GyA44Ri5211CvP8RsC0UnCk3Te4lXv_M0HNYHyRQeGPH1MAuzmTk_1eqQWRABejAaql3e4DHu15C0R2wwiJ16SlNZxlYba-7jy9CFvm"/>
+</section>
+<!-- The Chaos -->
+<section class="bg-primary-fixed border-4 border-on-background p-stack-lg hard-shadow relative z-20 translate-x-4">
+<h2 class="font-headline-lg text-headline-lg uppercase mb-stack-md text-on-background">THE CHAOS</h2>
+<div class="w-full h-1 bg-on-background mb-stack-md"></div>
+<p class="font-body-lg text-on-background">Our process abandoned traditional wireframes. We physically cut up print-outs of structural HTML tags and arranged them on a corkboard. We wanted the code to reflect the visual violence of the final product.</p>
+<ul class="list-none space-y-stack-sm mt-stack-md">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">warning</span>
+<span class="font-body-md font-bold">Discarded 40 iterations of 'clean' UI.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">electric_bolt</span>
+<span class="font-body-md font-bold">Implemented forced asymmetrical grids.</span>
+</li>
+</ul>
+</section>
+</div>
+<!-- Tech Specs Sidebar -->
+<aside class="md:col-span-4 flex flex-col gap-stack-md">
+<div class="bg-inverse-surface text-on-tertiary border-4 border-on-background p-stack-md hard-shadow">
+<h3 class="font-headline-md text-headline-md uppercase mb-stack-sm text-secondary-container">TECH SPECS</h3>
+<div class="w-full h-1 bg-secondary-container mb-stack-md"></div>
+<div class="flex flex-col gap-stack-sm">
+<div class="border-2 border-on-tertiary p-2">
+<p class="font-label-mono text-tertiary-fixed-dim">CLIENT</p>
+<p class="font-label-bold uppercase">Void Collective</p>
+</div>
+<div class="border-2 border-on-tertiary p-2">
+<p class="font-label-mono text-tertiary-fixed-dim">ROLE</p>
+<p class="font-label-bold uppercase">Lead Architect</p>
+</div>
+<div class="border-2 border-on-tertiary p-2">
+<p class="font-label-mono text-tertiary-fixed-dim">TIMELINE</p>
+<p class="font-label-bold uppercase">4 Weeks</p>
+</div>
+</div>
+<div class="mt-stack-lg">
+<p class="font-label-mono text-tertiary-fixed-dim mb-stack-sm">STACK TAGS</p>
+<div class="flex flex-wrap gap-2">
+<span class="bg-primary border-2 border-on-background px-2 py-1 font-label-mono text-on-primary">React</span>
+<span class="bg-secondary-container border-2 border-on-background px-2 py-1 font-label-mono text-on-background">Tailwind</span>
+<span class="bg-tertiary border-2 border-on-background px-2 py-1 font-label-mono text-on-tertiary">WebGL</span>
+<span class="bg-background border-2 border-on-background px-2 py-1 font-label-mono text-on-background">GSAP</span>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="flex flex-col items-start w-full px-gutter py-stack-lg gap-stack-md full-width border-t-8 border-on-background bg-on-background dark:bg-on-background text-background dark:text-background font-headline-lg text-headline-lg uppercase transition-all duration-200 mt-margin-desktop">
+<div class="font-display-xl text-display-xl font-black text-secondary-fixed-dim block py-10">SERALATHAN</div>
+<div class="flex flex-col md:flex-row gap-stack-md w-full border-t-2 border-background pt-stack-md">
+<a class="text-background hover:text-primary-container hover:skew-x-2 transition-transform" href="#">Github</a>
+<a class="text-background hover:text-primary-container hover:skew-x-2 transition-transform" href="#">LinkedIn</a>
+<a class="text-background hover:text-primary-container hover:skew-x-2 transition-transform" href="#">Source Code</a>
+<a class="text-background hover:text-primary-container hover:skew-x-2 transition-transform" href="#">Status</a>
+</div>
+<div class="font-label-mono text-sm mt-stack-lg w-full text-center text-surface-variant">
+            © 2024 SERALATHAN C A
+        </div>
+</footer>
+  <script src="../shared/site-nav.js"></script></body></html>
+
+

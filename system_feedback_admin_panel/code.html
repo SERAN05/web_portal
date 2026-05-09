@@ -1,0 +1,182 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Seralathan Archive - Feedback States</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary-container": "#362967",
+                        "tertiary": "#625595",
+                        "on-surface": "#1b1b1b",
+                        "secondary-container": "#fdd73b",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#e7deff",
+                        "surface-container-high": "#e8e8e8",
+                        "primary-fixed": "#ffdad8",
+                        "inverse-on-surface": "#f1f1f1",
+                        "primary-container": "#ff6b6b",
+                        "primary-fixed-dim": "#ffb3b0",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#e0bfbd",
+                        "surface-container": "#eeeeee",
+                        "secondary-fixed": "#ffe173",
+                        "background": "#f9f9f9",
+                        "on-tertiary-fixed": "#1e0e4e",
+                        "on-error": "#ffffff",
+                        "on-background": "#1b1b1b",
+                        "on-primary-fixed": "#410006",
+                        "inverse-primary": "#ffb3b0",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#705d00",
+                        "tertiary-fixed-dim": "#ccbeff",
+                        "surface": "#f9f9f9",
+                        "outline": "#8c706f",
+                        "surface-bright": "#f9f9f9",
+                        "primary": "#ae2f34",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#ae2f34",
+                        "on-surface-variant": "#584140",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-tertiary-fixed-variant": "#4a3d7c",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-dim": "#dadada",
+                        "on-secondary-fixed-variant": "#554500",
+                        "on-secondary-container": "#715d00",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#a092d7",
+                        "on-primary-fixed-variant": "#8c1520",
+                        "on-secondary-fixed": "#221b00",
+                        "on-primary-container": "#6d0010",
+                        "inverse-surface": "#303030",
+                        "secondary-fixed-dim": "#e8c426"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "stack-sm": "8px",
+                        "stack-lg": "32px",
+                        "margin-desktop": "48px",
+                        "unit": "4px",
+                        "gutter": "24px",
+                        "stack-md": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Space Grotesk"],
+                        "label-bold": ["Space Grotesk"],
+                        "headline-lg": ["Space Grotesk"],
+                        "display-xl": ["Space Grotesk"],
+                        "headline-lg-mobile": ["Space Grotesk"],
+                        "body-md": ["Space Grotesk"],
+                        "label-mono": ["Space Grotesk"],
+                        "body-lg": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "label-bold": ["14px", {"lineHeight": "1.0", "fontWeight": "700"}],
+                        "headline-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "display-xl": ["80px", {"lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.1", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "label-mono": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.5", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .halftone-bg {
+            background-image: radial-gradient(circle, #000 1px, transparent 1px);
+            background-size: 8px 8px;
+            opacity: 0.05;
+        }
+        .grid-bg {
+            background-image: linear-gradient(to right, #000000 1px, transparent 1px), linear-gradient(to bottom, #000000 1px, transparent 1px);
+            background-size: 20px 20px;
+            opacity: 0.1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen relative overflow-hidden flex flex-col md:flex-row p-gutter gap-gutter">
+<!-- Global Background Texture -->
+<div class="absolute inset-0 grid-bg pointer-events-none z-0"></div>
+<!-- State 1: Publishing -->
+<div class="flex-1 bg-surface border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] relative z-10 flex flex-col justify-center items-center p-stack-lg min-h-[400px]">
+<div class="absolute top-0 left-0 w-full border-b-4 border-black flex items-center justify-between px-stack-md py-stack-sm bg-secondary-container">
+<span class="font-label-bold text-label-bold uppercase tracking-widest text-on-secondary-container">System Status</span>
+<span class="material-symbols-outlined text-on-secondary-container" style="font-variation-settings: 'FILL' 1;">sync</span>
+</div>
+<div class="text-center mt-stack-lg space-y-stack-md">
+<div class="inline-block bg-background border-4 border-black p-stack-md shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] -rotate-2">
+<span class="material-symbols-outlined text-[64px]" style="font-variation-settings: 'FILL' 1;">settings</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-surface">Publishing...</h2>
+<div class="w-full max-w-[200px] mx-auto border-4 border-black h-8 bg-surface-variant relative overflow-hidden">
+<div class="absolute inset-0 bg-primary-container border-r-4 border-black w-3/4"></div>
+<div class="absolute inset-0 flex items-center justify-center font-label-bold text-label-bold z-10 mix-blend-difference text-white">TRANSMITTING</div>
+</div>
+</div>
+</div>
+<!-- State 2: Success -->
+<div class="flex-1 bg-surface border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] relative z-10 flex flex-col justify-center items-center p-stack-lg min-h-[400px]">
+<div class="absolute top-0 left-0 w-full border-b-4 border-black flex items-center justify-between px-stack-md py-stack-sm bg-[#A3E635]"> <!-- Using a brutalist green accent -->
+<span class="font-label-bold text-label-bold uppercase tracking-widest text-black">Link Established</span>
+<span class="material-symbols-outlined text-black" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="text-center mt-stack-lg space-y-stack-md relative">
+<div class="absolute -top-10 -right-10 bg-secondary-container border-2 border-black px-4 py-1 rotate-6 font-label-bold text-label-bold shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
+                LIVE
+            </div>
+<div class="inline-block bg-background border-4 border-black p-stack-md shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] rotate-2">
+<span class="material-symbols-outlined text-[64px] text-black" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-surface">Uplink Stable</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mx-auto border-l-4 border-black pl-stack-sm text-left">
+                Data packet successfully injected into the main archive sequence. All nodes updated.
+            </p>
+<button class="mt-stack-md bg-black text-white border-4 border-black px-stack-lg py-stack-sm font-label-bold text-label-bold shadow-[4px_4px_0px_0px_rgba(255,107,107,1)] active:translate-x-1 active:translate-y-1 active:shadow-none transition-all uppercase flex items-center gap-2 mx-auto hover:bg-surface-variant hover:text-black">
+                View Live <span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+</div>
+</div>
+<!-- State 3: Failure -->
+<div class="flex-1 bg-surface border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] relative z-10 flex flex-col justify-center items-center p-stack-lg min-h-[400px]">
+<div class="absolute top-0 left-0 w-full border-b-4 border-black flex items-center justify-between px-stack-md py-stack-sm bg-primary-container">
+<span class="font-label-bold text-label-bold uppercase tracking-widest text-on-primary-container">Critical Error</span>
+<span class="material-symbols-outlined text-on-primary-container" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+<div class="text-center mt-stack-lg space-y-stack-md relative">
+<div class="absolute -top-6 -left-8 bg-black text-white border-2 border-black px-4 py-1 -rotate-6 font-label-mono text-label-mono shadow-[2px_2px_0px_0px_rgba(255,217,61,1)]">
+                ERR_DATA_COLLISION
+            </div>
+<div class="inline-block bg-background border-4 border-black p-stack-md shadow-[4px_4px_0px_0px_rgba(255,107,107,1)] -rotate-3">
+<span class="material-symbols-outlined text-[64px] text-primary" style="font-variation-settings: 'FILL' 1;">broken_image</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-surface">Connection Broken</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mx-auto border-y-4 border-black py-stack-sm">
+                Packet rejected at node 0x4F. Check integrity and re-transmit immediately.
+            </p>
+<button class="mt-stack-md bg-secondary-container text-black border-4 border-black px-stack-lg py-stack-sm font-label-bold text-label-bold shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] active:translate-x-1 active:translate-y-1 active:shadow-none transition-all uppercase flex items-center gap-2 mx-auto hover:bg-surface-variant">
+<span class="material-symbols-outlined text-[18px]">replay</span> Retry Link
+            </button>
+</div>
+</div>
+  <script src="../shared/site-nav.js"></script></body></html>
+

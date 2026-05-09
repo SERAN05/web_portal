@@ -1,0 +1,245 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Verified Transmissions | Seralathan C A</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Space Grotesk for the brutalist aesthetic -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary": "#ae2f34",
+                      "on-error-container": "#93000a",
+                      "surface-bright": "#f9f9f9",
+                      "surface": "#f9f9f9",
+                      "outline": "#8c706f",
+                      "on-tertiary-fixed-variant": "#4a3d7c",
+                      "surface-container-highest": "#e2e2e2",
+                      "surface-tint": "#ae2f34",
+                      "on-surface-variant": "#584140",
+                      "inverse-primary": "#ffb3b0",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed-dim": "#ccbeff",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary": "#705d00",
+                      "on-secondary": "#ffffff",
+                      "on-secondary-container": "#715d00",
+                      "secondary-fixed-dim": "#e8c426",
+                      "on-secondary-fixed": "#221b00",
+                      "on-primary-container": "#6d0010",
+                      "inverse-surface": "#303030",
+                      "on-primary-fixed-variant": "#8c1520",
+                      "tertiary-container": "#a092d7",
+                      "surface-container-low": "#f3f3f3",
+                      "surface-dim": "#dadada",
+                      "on-secondary-fixed-variant": "#554500",
+                      "secondary-container": "#fdd73b",
+                      "on-tertiary": "#ffffff",
+                      "tertiary": "#625595",
+                      "on-tertiary-container": "#362967",
+                      "surface-variant": "#e2e2e2",
+                      "on-surface": "#1b1b1b",
+                      "on-tertiary-fixed": "#1e0e4e",
+                      "background": "#f9f9f9",
+                      "surface-container": "#eeeeee",
+                      "secondary-fixed": "#ffe173",
+                      "on-primary-fixed": "#410006",
+                      "on-background": "#1b1b1b",
+                      "on-error": "#ffffff",
+                      "primary-container": "#ff6b6b",
+                      "primary-fixed": "#ffdad8",
+                      "inverse-on-surface": "#f1f1f1",
+                      "surface-container-high": "#e8e8e8",
+                      "tertiary-fixed": "#e7deff",
+                      "outline-variant": "#e0bfbd",
+                      "primary-fixed-dim": "#ffb3b0",
+                      "on-primary": "#ffffff",
+                      "error-container": "#ffdad6"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-md": "16px",
+                      "gutter": "24px",
+                      "unit": "4px",
+                      "margin-desktop": "48px",
+                      "stack-sm": "8px",
+                      "stack-lg": "32px",
+                      "margin-mobile": "16px"
+              },
+              "fontFamily": {
+                      "label-bold": ["Space Grotesk"],
+                      "headline-lg": ["Space Grotesk"],
+                      "display-xl": ["Space Grotesk"],
+                      "headline-lg-mobile": ["Space Grotesk"],
+                      "body-md": ["Space Grotesk"],
+                      "headline-md": ["Space Grotesk"],
+                      "label-mono": ["Space Grotesk"],
+                      "body-lg": ["Space Grotesk"]
+              },
+              "fontSize": {
+                      "label-bold": ["14px", { "lineHeight": "1.0", "fontWeight": "700" }],
+                      "headline-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                      "display-xl": ["80px", { "lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                      "headline-lg-mobile": ["32px", { "lineHeight": "1.1", "fontWeight": "700" }],
+                      "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                      "headline-md": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                      "label-mono": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "400" }],
+                      "body-lg": ["18px", { "lineHeight": "1.5", "fontWeight": "500" }]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        /* Graph paper background detail */
+        .bg-graph-paper {
+            background-color: #f9f9f9;
+            background-image: 
+                linear-gradient(#e2e2e2 1px, transparent 1px),
+                linear-gradient(90deg, #e2e2e2 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        
+        /* Halftone overlay helper */
+        .halftone-overlay {
+            background-image: radial-gradient(#1b1b1b 10%, transparent 15%);
+            background-size: 8px 8px;
+            opacity: 0.1;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="bg-graph-paper text-on-background min-h-screen flex flex-col selection:bg-secondary-container selection:text-on-background">
+<!-- TopNavBar (Shared Component) -->
+<header class="sticky top-0 z-50 flex flex-wrap md:flex-nowrap justify-between items-center w-full px-gutter py-stack-md bg-background border-b-4 border-black dark:border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+<div class="flex items-center gap-stack-md">
+<span class="text-headline-md font-headline-md font-black text-on-background dark:text-on-background uppercase tracking-tighter">SERALATHAN C A</span>
+</div>
+<!-- Navigation Links (Web) -->
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="text-on-background dark:text-on-background font-label-bold text-label-bold uppercase hover:bg-secondary-container dark:hover:bg-secondary-container hover:text-on-secondary-container px-unit py-unit transition-colors" href="#">Projects</a>
+<!-- Active State based on 'Verified Transmissions' intent mapping loosely to Experience/Past Work -->
+<a class="text-primary dark:text-primary-container font-bold underline decoration-4 underline-offset-4 hover:bg-secondary-container dark:hover:bg-secondary-container hover:text-on-secondary-container px-unit py-unit transition-colors" href="#">Experience</a>
+<a class="text-on-background dark:text-on-background font-label-bold text-label-bold uppercase hover:bg-secondary-container dark:hover:bg-secondary-container hover:text-on-secondary-container px-unit py-unit transition-colors" href="#">Skills</a>
+<a class="text-on-background dark:text-on-background font-label-bold text-label-bold uppercase hover:bg-secondary-container dark:hover:bg-secondary-container hover:text-on-secondary-container px-unit py-unit transition-colors" href="#">Case Studies</a>
+</nav>
+<!-- Trailing Action -->
+<button class="bg-primary text-on-primary font-label-bold text-label-bold uppercase px-stack-md py-stack-sm border-4 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] active:translate-x-1 active:translate-y-1 active:shadow-none transition-all duration-75">
+            Hire Me
+        </button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg flex flex-col gap-stack-lg relative overflow-hidden">
+<!-- Faint Halftone overlay for texture -->
+<div class="absolute inset-0 halftone-overlay z-0"></div>
+<!-- Section Header -->
+<section class="relative z-10 border-l-8 border-primary pl-stack-md py-unit mb-stack-md">
+<h1 class="font-display-xl text-display-xl uppercase bg-secondary-container inline-block px-unit border-2 border-black -rotate-1 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+                Verified<br/>Transmissions
+            </h1>
+<p class="font-body-lg text-body-lg mt-stack-sm max-w-2xl bg-surface-container-lowest p-unit border-2 border-black shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
+                Intercepted communications and code reviews from allied operatives. All signatures cryptographically verified.
+            </p>
+</section>
+<!-- Asymmetric Bento Grid for Transmissions -->
+<section class="relative z-10 grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-min">
+<!-- Transmission 1: Large Feature -->
+<article class="col-span-1 md:col-span-8 bg-surface-container-lowest border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] p-stack-md flex flex-col gap-stack-md relative rotate-1 hover:-translate-y-1 hover:-translate-x-1 hover:shadow-[12px_12px_0px_0px_rgba(0,0,0,1)] transition-transform duration-100">
+<!-- Header / Metadata -->
+<div class="flex justify-between items-start border-b-4 border-black pb-stack-sm">
+<div class="flex items-center gap-unit bg-primary text-on-primary px-unit py-1 border-2 border-black font-label-mono text-label-mono uppercase">
+<span class="material-symbols-outlined text-[16px]">encrypted</span>
+                        Packet_ID: 0x8F2A
+                    </div>
+<div class="bg-secondary-container text-on-secondary-container px-unit py-1 border-2 border-black font-label-bold text-label-bold flex items-center gap-unit animate-pulse">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+                        STATUS: VERIFIED
+                    </div>
+</div>
+<!-- Body -->
+<div class="font-body-lg text-body-lg leading-relaxed">
+                    "Seralathan's ability to navigate legacy codebases is borderline anomalous. During Operation Re-Arch, he refactored critical monolithic structures into isolated microservices without a single dropped packet. His code is brutal, efficient, and lacks any unnecessary corporate fluff. A highly recommended asset for high-stakes deployments."
+                </div>
+<!-- Footer / Signature -->
+<div class="mt-auto pt-stack-md border-t-2 border-dashed border-black flex flex-wrap justify-between items-end gap-stack-sm">
+<div>
+<div class="font-label-bold text-label-bold uppercase text-surface-tint">Sender Signature:</div>
+<div class="font-headline-md text-headline-md uppercase tracking-tight">Elena R.</div>
+<div class="font-label-mono text-label-mono">Lead Architect // Void Dynamics</div>
+</div>
+<div class="text-right">
+<div class="font-label-mono text-label-mono text-on-surface-variant">Decryption Key</div>
+<div class="font-label-mono text-label-mono bg-inverse-surface text-inverse-on-surface px-2 py-1 mt-1 border-2 border-black">
+                            A9B2-44FF-X019-ZZQ1
+                        </div>
+</div>
+</div>
+</article>
+<!-- Transmission 2: Narrow Vertical -->
+<article class="col-span-1 md:col-span-4 bg-tertiary-container text-on-tertiary-container border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] p-stack-md flex flex-col gap-stack-md -rotate-2 relative hover:-translate-y-1 hover:-translate-x-1 hover:shadow-[12px_12px_0px_0px_rgba(0,0,0,1)] transition-transform duration-100">
+<div class="flex justify-between items-center border-b-2 border-black pb-stack-sm">
+<span class="font-label-mono text-label-mono uppercase bg-black text-white px-1">Code_Review</span>
+<span class="material-symbols-outlined">terminal</span>
+</div>
+<div class="font-body-md text-body-md bg-surface-container-lowest text-on-surface p-stack-sm border-2 border-black">
+                    &gt; Executing behavioral analysis...<br/>
+                    &gt; Result: Exceptional.<br/><br/>
+                    "Rarely do you find an engineer who balances chaotic creative problem-solving with rigid adherence to deployment protocols. Delivered the frontend overhaul 2 sprints ahead of the termination date."
+                </div>
+<div class="mt-auto">
+<div class="font-label-bold text-label-bold uppercase">Signature: M. Vance</div>
+<div class="font-label-mono text-label-mono">Product Lead</div>
+<div class="mt-stack-sm bg-primary text-on-primary text-center py-1 border-2 border-black font-label-bold text-label-bold">
+                        [ AUTH_VALID ]
+                    </div>
+</div>
+</article>
+<!-- Transmission 3: Horizontal Bar -->
+<article class="col-span-1 md:col-span-12 bg-surface-container-highest border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] p-stack-md flex flex-col md:flex-row items-center gap-stack-md relative rotate-0 hover:-translate-y-1 hover:-translate-x-1 hover:shadow-[12px_12px_0px_0px_rgba(0,0,0,1)] transition-transform duration-100">
+<div class="flex-shrink-0 bg-secondary-container p-stack-sm border-4 border-black transform -rotate-3">
+<span class="material-symbols-outlined text-[48px] block">verified_user</span>
+</div>
+<div class="flex-grow pl-0 md:pl-stack-md border-t-4 md:border-t-0 md:border-l-4 border-black pt-stack-sm md:pt-0">
+<div class="font-label-mono text-label-mono uppercase mb-unit text-primary">SysLog Entry // T-Minus 400 Days</div>
+<div class="font-body-lg text-body-lg">
+                        "If you need standard, off-the-shelf boilerplate, look elsewhere. If you need a system ripped down to the studs and rebuilt to withstand massive load spikes with an unapologetic aesthetic, Seralathan is the operative for the job. Flawless execution under extreme deadline pressure."
+                    </div>
+</div>
+<div class="flex-shrink-0 text-left md:text-right w-full md:w-auto mt-stack-md md:mt-0">
+<div class="font-headline-md text-headline-md uppercase bg-white px-unit border-2 border-black inline-block">Dr. K. Chen</div>
+<div class="font-label-bold text-label-bold mt-unit">CTO, Neurometrics</div>
+</div>
+</article>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full py-stack-lg px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-stack-md bg-on-background dark:bg-on-background border-t-8 border-black">
+<div class="text-label-bold font-headline-md text-background">
+            © 2024 SERALATHAN C A. BUILT FOR THE UNDERGROUND.
+        </div>
+<nav class="flex flex-wrap justify-center gap-stack-md">
+<!-- Active logic isn't strictly applicable to these generic footer links in this context, default to inactive/hover styles -->
+<a class="font-label-mono text-label-mono text-surface-variant opacity-80 hover:text-primary-container underline transition-colors duration-200" href="#">Github</a>
+<a class="font-label-mono text-label-mono text-surface-variant opacity-80 hover:text-primary-container underline transition-colors duration-200" href="#">LinkedIn</a>
+<a class="font-label-mono text-label-mono text-surface-variant opacity-80 hover:text-primary-container underline transition-colors duration-200" href="#">Source</a>
+<a class="font-label-mono text-label-mono text-surface-variant opacity-80 hover:text-primary-container underline transition-colors duration-200" href="#">Colophon</a>
+</nav>
+</footer>
+  <script src="../shared/site-nav.js"></script></body></html>
+
+

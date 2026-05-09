@@ -1,0 +1,327 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Seralathan Archive - Content Editor</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#f9f9f9",
+                        "on-secondary-fixed": "#221b00",
+                        "primary-fixed": "#ffdad8",
+                        "on-primary-fixed": "#410006",
+                        "tertiary-fixed": "#e7deff",
+                        "on-secondary-fixed-variant": "#554500",
+                        "secondary-container": "#fdd73b",
+                        "on-primary-fixed-variant": "#8c1520",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#625595",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#dadada",
+                        "surface-container-low": "#f3f3f3",
+                        "primary-fixed-dim": "#ffb3b0",
+                        "on-primary": "#ffffff",
+                        "outline": "#8c706f",
+                        "primary-container": "#ff6b6b",
+                        "error": "#ba1a1a",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#a092d7",
+                        "surface-container": "#eeeeee",
+                        "surface-bright": "#f9f9f9",
+                        "on-tertiary-fixed": "#1e0e4e",
+                        "on-surface": "#1b1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#303030",
+                        "background": "#f9f9f9",
+                        "surface-tint": "#ae2f34",
+                        "tertiary-fixed-dim": "#ccbeff",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-background": "#1b1b1b",
+                        "on-tertiary-container": "#362967",
+                        "on-surface-variant": "#584140",
+                        "inverse-primary": "#ffb3b0",
+                        "secondary-fixed-dim": "#e8c426",
+                        "secondary": "#705d00",
+                        "surface-container-highest": "#e2e2e2",
+                        "primary": "#ae2f34",
+                        "surface-container-high": "#e8e8e8",
+                        "outline-variant": "#e0bfbd",
+                        "on-primary-container": "#6d0010",
+                        "secondary-fixed": "#ffe173",
+                        "on-tertiary-fixed-variant": "#4a3d7c",
+                        "on-secondary-container": "#715d00",
+                        "surface-variant": "#e2e2e2",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "margin-desktop": "48px",
+                        "stack-md": "16px",
+                        "margin-mobile": "16px",
+                        "stack-sm": "8px",
+                        "stack-lg": "32px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "display-xl": ["Space Grotesk"],
+                        "body-lg": ["Space Grotesk"],
+                        "label-bold": ["Space Grotesk"],
+                        "headline-lg-mobile": ["Space Grotesk"],
+                        "label-mono": ["Space Grotesk"],
+                        "headline-lg": ["Space Grotesk"],
+                        "headline-md": ["Space Grotesk"],
+                        "body-md": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "display-xl": ["80px", { "lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.5", "fontWeight": "500" }],
+                        "label-bold": ["14px", { "lineHeight": "1.0", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.1", "fontWeight": "700" }],
+                        "label-mono": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #f9f9f9;
+            background-image: radial-gradient(#1b1b1b 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        
+        .neo-shadow {
+            box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+        }
+        
+        .neo-shadow-lg {
+            box-shadow: 8px 8px 0px 0px rgba(0,0,0,1);
+        }
+        
+        .neo-border {
+            border: 4px solid #1b1b1b;
+        }
+        
+        .neo-button {
+            transition: all 0.1s ease-in-out;
+        }
+        
+        .neo-button:active {
+            transform: translate(4px, 4px);
+            box-shadow: none;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 12px;
+            border-left: 4px solid #1b1b1b;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f9f9f9;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background-color: #1b1b1b;
+            border: 2px solid #f9f9f9;
+        }
+    </style>
+</head>
+<body class="min-h-screen text-on-background font-body-md custom-scrollbar selection:bg-secondary-container selection:text-on-background">
+<!-- TopNavBar Component -->
+<header class="bg-background border-b-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-gutter py-4 h-20 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-8">
+<a class="font-display-xl text-headline-md font-black uppercase tracking-tighter text-on-background" href="#">
+                    SERALATHAN
+                </a>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-on-background font-bold hover:bg-secondary-container transition-transform hover:-translate-y-1 px-3 py-1 neo-border" href="#">Archive</a>
+<a class="text-on-background font-bold hover:bg-secondary-container transition-transform hover:-translate-y-1 px-3 py-1 neo-border" href="#">Experience</a>
+<a class="text-on-background font-bold hover:bg-secondary-container transition-transform hover:-translate-y-1 px-3 py-1 neo-border" href="#">Projects</a>
+<a class="text-primary underline decoration-4 underline-offset-8 px-3 py-1 hover:bg-secondary-container transition-transform hover:-translate-y-1" href="#">Admin</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex items-center neo-border bg-surface px-3 py-2 neo-shadow">
+<span class="material-symbols-outlined text-on-background">search</span>
+<input class="bg-transparent border-none outline-none focus:ring-0 text-on-background font-body-md w-48 ml-2" placeholder="Search..." type="text"/>
+</div>
+<button class="neo-border bg-secondary-container text-on-background font-bold px-6 py-2 neo-shadow neo-button active:translate-x-1 active:translate-y-1 transition-all">
+                    Hire Me
+                </button>
+</div>
+</div>
+</header>
+<main class="max-w-screen-2xl mx-auto px-gutter py-margin-desktop">
+<!-- Editor Header -->
+<div class="flex justify-between items-end mb-stack-lg border-b-8 border-on-background pb-4">
+<div>
+<div class="flex items-center gap-2 font-label-bold text-on-surface-variant mb-2">
+<span class="hover:text-primary-container cursor-pointer transition-colors">Admin</span>
+<span class="material-symbols-outlined" style="font-size: 16px;">arrow_forward_ios</span>
+<span class="text-on-background">New Post</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg">Create Content</h1>
+</div>
+<div class="flex items-center gap-4">
+<label class="flex items-center cursor-pointer gap-2 neo-border bg-surface px-4 py-2 neo-shadow">
+<span class="font-label-bold uppercase">Preview</span>
+<div class="relative">
+<input class="sr-only" type="checkbox"/>
+<div class="block bg-on-background w-10 h-6"></div>
+<div class="dot absolute left-1 top-1 bg-background w-4 h-4 transition"></div>
+</div>
+</label>
+</div>
+</div>
+<!-- Main Editor Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left Column: Editor Canvas -->
+<div class="lg:col-span-8 flex flex-col gap-stack-lg">
+<!-- Title Input -->
+<div class="relative bg-surface neo-border neo-shadow-lg p-2 rotate-[0.5deg]">
+<input class="w-full bg-transparent border-none outline-none focus:ring-0 focus:bg-secondary-container font-headline-md text-headline-md text-on-background p-4 placeholder-on-surface-variant transition-colors" placeholder="ENTER TITLE HERE..." type="text"/>
+</div>
+<!-- Markdown Editor -->
+<div class="bg-surface neo-border neo-shadow-lg -rotate-[0.5deg] flex flex-col">
+<!-- Toolbar -->
+<div class="border-b-4 border-on-background p-2 bg-surface-container-high flex flex-wrap gap-2 items-center">
+<button class="p-2 neo-border bg-surface hover:bg-secondary-container transition-colors neo-shadow neo-button" title="Bold">
+<span class="material-symbols-outlined font-bold">format_bold</span>
+</button>
+<button class="p-2 neo-border bg-surface hover:bg-secondary-container transition-colors neo-shadow neo-button" title="Italic">
+<span class="material-symbols-outlined italic">format_italic</span>
+</button>
+<button class="p-2 neo-border bg-surface hover:bg-secondary-container transition-colors neo-shadow neo-button" title="Heading">
+<span class="material-symbols-outlined">title</span>
+</button>
+<div class="w-1 h-8 bg-on-background mx-2"></div>
+<button class="p-2 neo-border bg-surface hover:bg-secondary-container transition-colors neo-shadow neo-button" title="Link">
+<span class="material-symbols-outlined">link</span>
+</button>
+<button class="p-2 neo-border bg-surface hover:bg-secondary-container transition-colors neo-shadow neo-button" title="Quote">
+<span class="material-symbols-outlined">format_quote</span>
+</button>
+<button class="p-2 neo-border bg-surface hover:bg-secondary-container transition-colors neo-shadow neo-button" title="Code">
+<span class="material-symbols-outlined">code</span>
+</button>
+<div class="w-1 h-8 bg-on-background mx-2"></div>
+<button class="p-2 neo-border bg-surface hover:bg-secondary-container transition-colors neo-shadow neo-button" title="List">
+<span class="material-symbols-outlined">format_list_bulleted</span>
+</button>
+</div>
+<!-- Textarea -->
+<textarea class="w-full min-h-[500px] bg-transparent border-none outline-none focus:ring-0 focus:bg-[#FFFBEB] font-body-lg text-body-lg text-on-background p-6 resize-y custom-scrollbar transition-colors" placeholder="Start typing the raw truth..."></textarea>
+</div>
+</div>
+<!-- Right Column: Metadata Panel -->
+<div class="lg:col-span-4 flex flex-col gap-stack-lg">
+<!-- Publishing Card -->
+<div class="bg-surface neo-border neo-shadow-lg p-6">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile mb-4 border-b-4 border-on-background pb-2 uppercase tracking-tighter">Publishing</h3>
+<div class="flex flex-col gap-4 mt-6">
+<div class="flex items-center justify-between font-label-bold bg-surface-container p-3 neo-border">
+<span>Status:</span>
+<span class="text-primary-container bg-on-background px-2 py-1">DRAFT</span>
+</div>
+<div class="grid grid-cols-2 gap-4 mt-4">
+<button class="neo-border bg-surface-container-high hover:bg-surface-variant text-on-background font-label-bold uppercase py-3 px-4 neo-shadow neo-button">
+                                Save Draft
+                            </button>
+<button class="neo-border bg-secondary-container hover:bg-[#FFC900] text-on-background font-label-bold uppercase py-3 px-4 neo-shadow neo-button">
+                                Publish Now
+                            </button>
+</div>
+<button class="w-full mt-4 neo-border bg-primary-container hover:bg-[#FF4D4D] text-on-primary font-label-bold uppercase py-3 px-4 neo-shadow neo-button flex justify-center items-center gap-2">
+<span class="material-symbols-outlined">delete</span>
+                            Trash
+                        </button>
+</div>
+</div>
+<!-- Categories & Tags Card -->
+<div class="bg-surface neo-border neo-shadow-lg p-6 rotate-[1deg]">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile mb-4 border-b-4 border-on-background pb-2 uppercase tracking-tighter">Taxonomy</h3>
+<div class="mt-6 flex flex-col gap-6">
+<div>
+<label class="block font-label-bold uppercase mb-2">Category</label>
+<div class="relative neo-border bg-surface neo-shadow">
+<select class="w-full bg-transparent border-none outline-none focus:ring-0 font-body-md p-3 appearance-none focus:bg-secondary-container transition-colors cursor-pointer">
+<option>Design</option>
+<option>Development</option>
+<option>Thoughts</option>
+<option>Archive</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-on-background bg-on-background border-l-4 border-on-background text-surface">
+<span class="material-symbols-outlined">arrow_drop_down</span>
+</div>
+</div>
+</div>
+<div>
+<label class="block font-label-bold uppercase mb-2">Tags</label>
+<div class="neo-border bg-surface p-2 neo-shadow focus-within:bg-secondary-container transition-colors">
+<div class="flex flex-wrap gap-2 mb-2">
+<span class="inline-flex items-center gap-1 bg-on-background text-surface font-label-mono px-2 py-1 neo-border border-surface">
+                                        #neo-brutalism
+                                        <button class="hover:text-primary-container"><span class="material-symbols-outlined" style="font-size: 14px;">close</span></button>
+</span>
+<span class="inline-flex items-center gap-1 bg-on-background text-surface font-label-mono px-2 py-1 neo-border border-surface">
+                                        #ui-design
+                                        <button class="hover:text-primary-container"><span class="material-symbols-outlined" style="font-size: 14px;">close</span></button>
+</span>
+</div>
+<input class="w-full bg-transparent border-none outline-none focus:ring-0 font-body-md p-1" placeholder="Add new tag..." type="text"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Media Upload Card -->
+<div class="bg-surface neo-border neo-shadow-lg p-6 -rotate-[1deg]">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile mb-4 border-b-4 border-on-background pb-2 uppercase tracking-tighter">Media</h3>
+<div class="mt-6 border-4 border-dashed border-on-background bg-surface-container-low p-8 text-center hover:bg-secondary-container transition-colors cursor-pointer group flex flex-col items-center justify-center min-h-[200px]">
+<span class="material-symbols-outlined text-[48px] mb-4 group-hover:scale-110 transition-transform">upload_file</span>
+<p class="font-label-bold uppercase">Drag &amp; Drop Assets</p>
+<p class="font-label-mono mt-2 text-on-surface-variant">or click to browse</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Component -->
+<footer class="bg-on-background w-full border-t-8 border-on-background mt-margin-desktop">
+<div class="flex flex-col items-start w-full px-gutter py-stack-lg gap-stack-md max-w-screen-2xl mx-auto">
+<span class="font-display-xl text-display-xl font-black text-secondary-fixed-dim block py-10 uppercase">
+                Seralathan
+            </span>
+<div class="flex flex-wrap gap-8 w-full border-t-4 border-secondary-fixed-dim pt-8">
+<nav class="flex flex-wrap gap-6">
+<a class="font-headline-lg text-headline-lg uppercase text-background hover:skew-x-2 transition-transform duration-200" href="#">Github</a>
+<a class="font-headline-lg text-headline-lg uppercase text-background hover:skew-x-2 transition-transform duration-200" href="#">LinkedIn</a>
+<a class="font-headline-lg text-headline-lg uppercase text-background hover:skew-x-2 transition-transform duration-200" href="#">Source Code</a>
+<a class="font-headline-lg text-headline-lg uppercase text-background hover:skew-x-2 transition-transform duration-200" href="#">Status</a>
+</nav>
+</div>
+<div class="mt-8">
+<p class="font-label-mono text-background">© 2024 SERALATHAN C A</p>
+</div>
+</div>
+</footer>
+  <script src="../shared/site-nav.js"></script></body></html>
+
+

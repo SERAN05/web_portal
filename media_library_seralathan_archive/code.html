@@ -1,0 +1,316 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Media Library - SERALATHAN C A</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#ccbeff",
+                    "on-secondary-fixed-variant": "#554500",
+                    "secondary-container": "#fdd73b",
+                    "surface": "#FFFDF5", /* Custom Cream applied to surface for this design */
+                    "on-primary-fixed-variant": "#8c1520",
+                    "surface-variant": "#e2e2e2",
+                    "primary-container": "#ff6b6b",
+                    "surface-container": "#eeeeee",
+                    "surface-container-low": "#f3f3f3",
+                    "secondary": "#705d00",
+                    "error": "#ba1a1a",
+                    "on-secondary-container": "#715d00",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#ae2f34",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#a092d7",
+                    "secondary-fixed-dim": "#e8c426",
+                    "on-primary-fixed": "#410006",
+                    "on-error-container": "#93000a",
+                    "tertiary": "#625595",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e8e8e8",
+                    "outline": "#8c706f",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-tertiary-fixed": "#1e0e4e",
+                    "inverse-surface": "#303030",
+                    "secondary-fixed": "#ffe173",
+                    "outline-variant": "#e0bfbd",
+                    "background": "#FFFDF5", /* Custom Cream applied */
+                    "primary": "#ae2f34",
+                    "tertiary-fixed": "#e7deff",
+                    "on-secondary-fixed": "#221b00",
+                    "inverse-primary": "#ffb3b0",
+                    "on-tertiary-fixed-variant": "#4a3d7c",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#f9f9f9",
+                    "inverse-on-surface": "#f1f1f1",
+                    "on-background": "#1b1b1b",
+                    "primary-fixed-dim": "#ffb3b0",
+                    "primary-fixed": "#ffdad8",
+                    "on-surface-variant": "#584140",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-container": "#6d0010",
+                    "surface-dim": "#dadada",
+                    "on-surface": "#1b1b1b",
+                    "on-tertiary-container": "#362967",
+                    "neo-black": "#000000",
+                    "neo-yellow": "#FFD93D",
+                    "neo-red": "#FF6B6B",
+                    "neo-blue": "#4D96FF",
+                    "neo-green": "#6BCB77"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px", /* Brutalist flat corners */
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "0px"
+            },
+            "spacing": {
+                    "unit": "4px",
+                    "gutter": "24px",
+                    "stack-md": "16px",
+                    "stack-lg": "32px",
+                    "margin-mobile": "16px",
+                    "stack-sm": "8px",
+                    "margin-desktop": "48px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Space Grotesk"],
+                    "headline-lg": ["Space Grotesk"],
+                    "display-xl": ["Space Grotesk"],
+                    "body-md": ["Space Grotesk"],
+                    "body-lg": ["Space Grotesk"],
+                    "headline-md": ["Space Grotesk"],
+                    "label-bold": ["Space Grotesk"],
+                    "label-mono": ["Space Grotesk"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.1", "fontWeight": "700"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display-xl": ["80px", {"lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-bold": ["14px", {"lineHeight": "1.0", "fontWeight": "700"}],
+                    "label-mono": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #FFFDF5;
+            /* Halftone overlay pattern */
+            background-image: radial-gradient(circle at center, #000000 1px, transparent 1.5px);
+            background-size: 20px 20px;
+        }
+        /* Hide scrollbar for clean neo-brutalist look on sidebar */
+        ::-webkit-scrollbar {
+            width: 12px;
+            border-left: 4px solid #000;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FFFDF5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #000;
+            border: 2px solid #FFFDF5;
+        }
+    </style>
+</head>
+<body class="text-on-background font-body-md h-screen flex overflow-hidden">
+<!-- TopNavBar for Mobile (Visible on Mobile, Hidden on md) -->
+<nav class="md:hidden sticky top-0 z-50 flex justify-between items-center px-margin-mobile py-stack-md w-full bg-surface border-b-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+<div class="font-headline-md text-headline-md font-black tracking-tighter text-on-surface">SERALATHAN C A</div>
+<button class="border-4 border-on-background bg-secondary-container p-2 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all">
+<span class="material-symbols-outlined font-bold text-on-background">menu</span>
+</button>
+</nav>
+<!-- SideNavBar (Hidden on Mobile, Visible on md) -->
+<aside class="hidden md:flex fixed left-0 top-0 h-full z-40 flex-col p-stack-md bg-surface-container border-r-4 border-on-background shadow-[8px_0px_0px_0px_rgba(0,0,0,1)] w-64 justify-between">
+<div>
+<div class="mb-8">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-black mb-2 border-b-4 border-on-background pb-2">Admin Panel</h1>
+<p class="font-label-mono text-label-mono uppercase tracking-widest bg-neo-yellow inline-block px-2 border-2 border-on-background shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">System Status: Active</p>
+</div>
+<button class="w-full mb-8 py-3 bg-neo-black text-on-primary font-label-bold text-label-bold uppercase border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:bg-on-background hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all active:translate-x-1 active:translate-y-1">
+                New Entry
+            </button>
+<nav class="flex flex-col gap-4">
+<a class="flex items-center gap-2 text-on-surface p-stack-sm hover:bg-surface-variant font-label-bold text-label-bold uppercase border-2 border-transparent hover:border-on-background transition-all" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+                    Dashboard
+                </a>
+<a class="flex items-center gap-2 text-on-surface p-stack-sm hover:bg-surface-variant font-label-bold text-label-bold uppercase border-2 border-transparent hover:border-on-background transition-all" href="#">
+<span class="material-symbols-outlined">edit_note</span>
+                    Editor
+                </a>
+<a class="flex items-center gap-2 bg-secondary-container text-on-secondary-container border-4 border-on-background p-stack-sm shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] font-label-bold text-label-bold uppercase transform -rotate-1" href="#">
+<span class="material-symbols-outlined">perm_media</span>
+                    Media Library
+                </a>
+</nav>
+</div>
+<div class="flex flex-col gap-4 border-t-4 border-on-background pt-4 mt-8">
+<a class="flex items-center gap-2 text-on-surface p-stack-sm hover:bg-surface-variant font-label-bold text-label-bold uppercase" href="#">
+<span class="material-symbols-outlined">settings</span>
+                Settings
+            </a>
+<a class="flex items-center gap-2 text-on-surface p-stack-sm hover:bg-surface-variant font-label-bold text-label-bold uppercase" href="#">
+<span class="material-symbols-outlined">logout</span>
+                Sign Out
+            </a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 md:ml-64 h-full overflow-y-auto bg-transparent p-margin-mobile md:p-margin-desktop">
+<!-- Page Header -->
+<header class="mb-stack-lg border-b-8 border-on-background pb-4 flex justify-between items-end">
+<div>
+<h2 class="font-display-xl text-display-xl text-on-background drop-shadow-[4px_4px_0px_rgba(255,107,107,1)]">MEDIA LIB</h2>
+<p class="font-body-lg text-body-lg mt-2 bg-on-background text-on-primary inline-block px-3 py-1 font-bold">142 ASSETS TOTAL</p>
+</div>
+<div class="hidden lg:block">
+<img alt="Admin Avatar" class="w-16 h-16 border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] object-cover rounded-none" data-alt="A small, square close-up portrait of a serious individual in a dark jacket, acting as an avatar. The image is framed by a thick, pure black 4px border with a hard 4px black shadow underneath, placed on a light cream background with subtle halftone dot patterns. The style is raw, lo-fi, and reminiscent of a high-contrast xeroxed punk zine." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAutq4InV2tBUQM5mTAUY6x0QMZgRFzscquJNb4MBvX2gHpcQyicFhD2VSdIXqeemyAtkZboaidnd6eFc97Vdnuu5CT6y6qcELZlL0IUH-P9MQ_RCFIQjmxWVeXZUzUWzUpVADx2aoofrCLOhcaDNd7bRAj3NVCCnx2qeapKMohjvb_RvJboQUIlKud8QRRIfr0Vd7zB3aDHOtcCctfTeOTz0sToTeEvXwwB_7Xx_K06YDgAEOqxajHZx484ArK5lOG4NRijP-WPFOV"/>
+</div>
+</header>
+<!-- Bulk Upload Dropzone -->
+<section class="mb-stack-lg bg-neo-yellow border-4 border-on-background shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] p-stack-lg text-center relative overflow-hidden group hover:-translate-y-1 transition-transform">
+<!-- Decorative caution tape background stripes -->
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background: repeating-linear-gradient(45deg, #000, #000 20px, transparent 20px, transparent 40px);"></div>
+<div class="relative z-10 flex flex-col items-center gap-4">
+<span class="material-symbols-outlined text-[64px] text-on-background">cloud_upload</span>
+<h3 class="font-headline-md text-headline-md font-black">DROP FILES HERE TO UPLOAD</h3>
+<p class="font-label-mono text-label-mono uppercase tracking-widest mb-4 font-bold border-b-2 border-on-background pb-1">OR CLICK THE BUTTON BELOW</p>
+<button class="bg-surface text-on-background font-label-bold text-label-bold uppercase border-4 border-on-background px-8 py-4 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:bg-neo-black hover:text-on-primary hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all active:translate-x-1 active:translate-y-1 group-hover:bg-neo-blue group-hover:text-on-primary">
+                    Select Files
+                </button>
+</div>
+</section>
+<!-- Search & Filters -->
+<section class="mb-stack-lg flex flex-col lg:flex-row gap-6 justify-between items-start lg:items-center">
+<div class="relative w-full lg:w-1/2">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-background font-bold">search</span>
+<input class="w-full pl-12 pr-4 py-3 bg-surface border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] font-label-bold text-label-bold uppercase focus:outline-none focus:bg-neo-yellow focus:shadow-none focus:translate-x-1 focus:translate-y-1 transition-all placeholder:text-on-background" placeholder="SEARCH ASSETS..." type="text"/>
+</div>
+<div class="flex flex-wrap gap-4">
+<button class="bg-neo-black text-on-primary font-label-bold text-label-bold uppercase border-4 border-on-background px-4 py-2 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all active:translate-x-1 active:translate-y-1">
+                    All Files
+                </button>
+<button class="bg-surface text-on-background font-label-bold text-label-bold uppercase border-4 border-on-background px-4 py-2 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:bg-neo-green hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all active:translate-x-1 active:translate-y-1 transform rotate-1">
+                    Images
+                </button>
+<button class="bg-surface text-on-background font-label-bold text-label-bold uppercase border-4 border-on-background px-4 py-2 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:bg-neo-blue hover:text-on-primary hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all active:translate-x-1 active:translate-y-1 transform -rotate-1">
+                    Docs/PDFs
+                </button>
+</div>
+</section>
+<!-- Media Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-gutter mb-stack-lg">
+<!-- Asset Card 1: Image -->
+<article class="bg-surface border-4 border-on-background shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] flex flex-col group transform transition-transform hover:-translate-y-2 hover:-rotate-1">
+<div class="h-48 border-b-4 border-on-background relative overflow-hidden bg-surface-variant">
+<img alt="Cyberpunk City" class="w-full h-full object-cover filter grayscale contrast-125 group-hover:filter-none transition-all duration-300" data-alt="A gritty cyberpunk cityscape at night, heavily filtered in black and white with high contrast, resembling a photocopied flyer. The image fills the top half of a thick-bordered card component. The styling is neo-brutalist with pure black outlines and hard shadows on a cream-colored textured background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnc6jmmM1gwwXLQardnlUpDFr-eOs31Arf7EZy9E3HSCLuCFSNg-iZPO8lltgrF1RcUecVOEbne0MGxSAp4ZqLeU1cZHU3mLtIQPmRnazjLQd2K8C0tKqX_MLIAGdupKqX1_lPitCRzTGRmikvOZ-zZyDInKoHgipUsMSK0s3fKX001_nhWQycgNZ75SKGG0fhwpSb7iqTiE6smRbS0D7eNgABtkG-gwJt2BsI4jmefevpuCDZOsokG5b52NQsrJcCmPfXn9ekGRPS"/>
+<span class="absolute top-2 right-2 bg-neo-yellow text-on-background font-label-mono text-label-mono font-bold px-2 py-1 border-2 border-on-background shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">IMG</span>
+</div>
+<div class="p-4 flex-1 flex flex-col">
+<h4 class="font-label-bold text-label-bold truncate mb-1" title="cyber_city_v2_final.jpg">cyber_city_v2_final.jpg</h4>
+<p class="font-label-mono text-label-mono text-on-surface-variant mb-4">2.4 MB â€¢ Oct 24, 2024</p>
+<div class="mt-auto flex justify-between gap-2 border-t-2 border-on-background pt-3">
+<button class="flex-1 bg-surface border-2 border-on-background py-1 flex justify-center items-center hover:bg-neo-blue hover:text-on-primary transition-colors" title="Copy Link">
+<span class="material-symbols-outlined text-[18px]">link</span>
+</button>
+<button class="flex-1 bg-surface border-2 border-on-background py-1 flex justify-center items-center hover:bg-neo-black hover:text-on-primary transition-colors" title="View">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="flex-1 bg-surface border-2 border-on-background py-1 flex justify-center items-center hover:bg-neo-red hover:text-on-primary transition-colors group/del" title="Delete">
+<span class="material-symbols-outlined text-[18px] group-hover/del:animate-pulse">delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Asset Card 2: PDF -->
+<article class="bg-surface border-4 border-on-background shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] flex flex-col group transform transition-transform hover:-translate-y-2 hover:rotate-1">
+<div class="h-48 border-b-4 border-on-background relative flex items-center justify-center bg-neo-blue text-on-primary">
+<span class="material-symbols-outlined text-[80px]">picture_as_pdf</span>
+<span class="absolute top-2 right-2 bg-surface text-on-background font-label-mono text-label-mono font-bold px-2 py-1 border-2 border-on-background shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">PDF</span>
+</div>
+<div class="p-4 flex-1 flex flex-col">
+<h4 class="font-label-bold text-label-bold truncate mb-1" title="Project_Manifesto_2024.pdf">Project_Manifesto_2024.pdf</h4>
+<p class="font-label-mono text-label-mono text-on-surface-variant mb-4">845 KB â€¢ Oct 22, 2024</p>
+<div class="mt-auto flex justify-between gap-2 border-t-2 border-on-background pt-3">
+<button class="flex-1 bg-surface border-2 border-on-background py-1 flex justify-center items-center hover:bg-neo-blue hover:text-on-primary transition-colors" title="Copy Link">
+<span class="material-symbols-outlined text-[18px]">link</span>
+</button>
+<button class="flex-1 bg-surface border-2 border-on-background py-1 flex justify-center items-center hover:bg-neo-black hover:text-on-primary transition-colors" title="View">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="flex-1 bg-surface border-2 border-on-background py-1 flex justify-center items-center hover:bg-neo-red hover:text-on-primary transition-colors group/del" title="Delete">
+<span class="material-symbols-outlined text-[18px] group-hover/del:animate-pulse">delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Asset Card 3: Image -->
+<article class="bg-surface border-4 border-on-background shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] flex flex-col group transform transition-transform hover:-translate-y-2 hover:-rotate-1">
+<div class="h-48 border-b-4 border-on-background relative overflow-hidden bg-surface-variant">
+<img alt="Abstract Art" class="w-full h-full object-cover filter grayscale contrast-125 group-hover:filter-none transition-all duration-300" data-alt="Abstract fluid art texture with swirling patterns, rendered in stark black and white high contrast like a scanned zine page. The image sits within a heavy neo-brutalist card frame with sharp corners, thick black borders, and an offset solid black shadow against a textured light cream background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBik2M7RofHcYSp9g7WZHKqJw5AIEFyGITyPTF7FZ3asMfgXzGkbf_ESXLzbSsT9KiIm_xTmsdZC993hAxdy2wnoWmX5-dAIxDzThQ_TK07D60TKlX-k0bluUh_DQa0AHV-5zMHbk1I7exvKOPb8RoqUPPypS0hzP9WZYdbQdYZQz96KtOgzaKJpA99IMmVODNfECjbE8MBY9ZtX2RZo-a--17SpsR435Gl5Q2ep4XpTApPK9ct1S07_tsoXt2qo7IHvcJYExvN9Vbs"/>
+<span class="absolute top-2 right-2 bg-neo-yellow text-on-background font-label-mono text-label-mono font-bold px-2 py-1 border-2 border-on-background shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">IMG</span>
+</div>
+<div class="p-4 flex-1 flex flex-col">
+<h4 class="font-label-bold text-label-bold truncate mb-1" title="texture_pack_01.png">texture_pack_01.png</h4>
+<p class="font-label-mono text-label-mono text-on-surface-variant mb-4">5.1 MB â€¢ Oct 20, 2024</p>
+<div class="mt-auto flex justify-between gap-2 border-t-2 border-on-background pt-3">
+<button class="flex-1 bg-surface border-2 border-on-background py-1 flex justify-center items-center hover:bg-neo-blue hover:text-on-primary transition-colors" title="Copy Link">
+<span class="material-symbols-outlined text-[18px]">link</span>
+</button>
+<button class="flex-1 bg-surface border-2 border-on-background py-1 flex justify-center items-center hover:bg-neo-black hover:text-on-primary transition-colors" title="View">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="flex-1 bg-surface border-2 border-on-background py-1 flex justify-center items-center hover:bg-neo-red hover:text-on-primary transition-colors group/del" title="Delete">
+<span class="material-symbols-outlined text-[18px] group-hover/del:animate-pulse">delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Asset Card 4: Document -->
+<article class="bg-surface border-4 border-on-background shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] flex flex-col group transform transition-transform hover:-translate-y-2 hover:rotate-2">
+<div class="h-48 border-b-4 border-on-background relative flex items-center justify-center bg-neo-green text-on-background">
+<span class="material-symbols-outlined text-[80px]">description</span>
+<span class="absolute top-2 right-2 bg-surface text-on-background font-label-mono text-label-mono font-bold px-2 py-1 border-2 border-on-background shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">DOC</span>
+</div>
+<div class="p-4 flex-1 flex flex-col">
+<h4 class="font-label-bold text-label-bold truncate mb-1" title="Notes_Rough_Draft.docx">Notes_Rough_Draft.docx</h4>
+<p class="font-label-mono text-label-mono text-on-surface-variant mb-4">124 KB â€¢ Oct 18, 2024</p>
+<div class="mt-auto flex justify-between gap-2 border-t-2 border-on-background pt-3">
+<button class="flex-1 bg-surface border-2 border-on-background py-1 flex justify-center items-center hover:bg-neo-blue hover:text-on-primary transition-colors" title="Copy Link">
+<span class="material-symbols-outlined text-[18px]">link</span>
+</button>
+<button class="flex-1 bg-surface border-2 border-on-background py-1 flex justify-center items-center hover:bg-neo-black hover:text-on-primary transition-colors" title="View">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="flex-1 bg-surface border-2 border-on-background py-1 flex justify-center items-center hover:bg-neo-red hover:text-on-primary transition-colors group/del" title="Delete">
+<span class="material-symbols-outlined text-[18px] group-hover/del:animate-pulse">delete</span>
+</button>
+</div>
+</div>
+</article>
+</section>
+<!-- Load More Action -->
+<div class="flex justify-center mb-stack-lg">
+<button class="bg-neo-yellow text-on-background font-headline-md text-headline-md font-black border-8 border-on-background px-12 py-6 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:bg-neo-black hover:text-neo-yellow hover:translate-x-2 hover:translate-y-2 hover:shadow-none transition-all active:translate-x-2 active:translate-y-2 uppercase transform rotate-1">
+                Load More Trash
+            </button>
+</div>
+</main>
+  <script src="../shared/site-nav.js"></script></body></html>
+

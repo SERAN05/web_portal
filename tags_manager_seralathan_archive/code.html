@@ -1,0 +1,282 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Seralathan Archive - Tags Manager</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#e2e2e2",
+                        "inverse-primary": "#ffb3b0",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#362967",
+                        "tertiary-container": "#a092d7",
+                        "surface": "#f9f9f9",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#ffdad8",
+                        "surface-tint": "#ae2f34",
+                        "on-tertiary-fixed": "#1e0e4e",
+                        "surface-bright": "#f9f9f9",
+                        "tertiary": "#625595",
+                        "surface-dim": "#dadada",
+                        "secondary": "#705d00",
+                        "surface-container": "#eeeeee",
+                        "primary-container": "#ff6b6b",
+                        "outline-variant": "#e0bfbd",
+                        "outline": "#8c706f",
+                        "surface-variant": "#e2e2e2",
+                        "secondary-fixed-dim": "#e8c426",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#ffe173",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#ccbeff",
+                        "inverse-on-surface": "#f1f1f1",
+                        "tertiary-fixed": "#e7deff",
+                        "secondary-container": "#fdd73b",
+                        "on-background": "#1b1b1b",
+                        "on-primary-fixed-variant": "#8c1520",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#f3f3f3",
+                        "on-secondary-container": "#715d00",
+                        "on-surface": "#1b1b1b",
+                        "on-secondary-fixed-variant": "#554500",
+                        "primary": "#ae2f34",
+                        "background": "#FFFDF5", /* Forced Cream Background for Neo-Brutalism */
+                        "surface-container-high": "#e8e8e8",
+                        "inverse-surface": "#303030",
+                        "on-error-container": "#93000a",
+                        "primary-fixed-dim": "#ffb3b0",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-surface-variant": "#584140",
+                        "on-tertiary-fixed-variant": "#4a3d7c",
+                        "on-secondary-fixed": "#221b00",
+                        "on-primary-fixed": "#410006",
+                        "on-primary-container": "#6d0010",
+                        "vivid-yellow": "#FFD93D",
+                        "hot-red": "#FF6B6B"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "stack-md": "16px",
+                        "margin-desktop": "48px",
+                        "stack-sm": "8px",
+                        "stack-lg": "32px",
+                        "unit": "4px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["Space Grotesk"],
+                        "label-mono": ["Space Grotesk"],
+                        "headline-lg-mobile": ["Space Grotesk"],
+                        "display-xl": ["Space Grotesk"],
+                        "body-lg": ["Space Grotesk"],
+                        "headline-lg": ["Space Grotesk"],
+                        "body-md": ["Space Grotesk"],
+                        "headline-md": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["14px", { "lineHeight": "1.0", "fontWeight": "700" }],
+                        "label-mono": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.1", "fontWeight": "700" }],
+                        "display-xl": ["80px", { "lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.5", "fontWeight": "500" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-image: radial-gradient(circle, #e2e2e2 1px, transparent 1px); background-size: 20px 20px; }
+        .hard-shadow { box-shadow: 4px 4px 0px 0px rgba(0,0,0,1); }
+        .hard-shadow-lg { box-shadow: 8px 8px 0px 0px rgba(0,0,0,1); }
+        .neo-button { border: 4px solid #1b1b1b; transition: transform 0.1s, box-shadow 0.1s; }
+        .neo-button:active { transform: translate(4px, 4px); box-shadow: none !important; }
+        .neo-input:focus { background-color: #FFD93D; outline: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex font-body-md overflow-x-hidden">
+<!-- SideNavBar -->
+<nav class="bg-surface-container dark:bg-surface-dim h-screen w-64 border-r-4 border-on-background dark:border-on-surface fixed left-0 top-0 z-40 flex flex-col p-stack-md hidden md:flex">
+<div class="mb-stack-lg border-b-4 border-on-background pb-stack-sm">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-black uppercase text-primary dark:text-primary-fixed-dim tracking-tighter">Admin Panel</h1>
+<p class="font-label-mono text-label-mono mt-unit">System Status: Active</p>
+</div>
+<div class="flex-grow flex flex-col gap-stack-sm">
+<a class="font-label-bold text-label-bold uppercase flex items-center gap-2 text-on-surface p-stack-sm hover:bg-primary-container hover:text-on-primary-container transition-all neo-button" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+                Dashboard
+            </a>
+<a class="font-label-bold text-label-bold uppercase flex items-center gap-2 text-on-surface p-stack-sm hover:bg-primary-container hover:text-on-primary-container transition-all neo-button" href="#">
+<span class="material-symbols-outlined">edit_note</span>
+                Editor
+            </a>
+<a class="font-label-bold text-label-bold uppercase flex items-center gap-2 text-on-surface p-stack-sm hover:bg-primary-container hover:text-on-primary-container transition-all neo-button" href="#">
+<span class="material-symbols-outlined">perm_media</span>
+                Media Library
+            </a>
+<a class="font-label-bold text-label-bold uppercase flex items-center gap-2 bg-secondary-container text-on-secondary-container border-2 border-on-background p-stack-sm shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] active:translate-x-0.5 active:translate-y-0.5" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">sell</span>
+                Tags Manager
+            </a>
+</div>
+<button class="mt-auto mb-stack-md font-label-bold text-label-bold uppercase bg-vivid-yellow text-on-background p-stack-sm hard-shadow neo-button w-full text-center">
+            New Entry
+        </button>
+<div class="mt-auto border-t-4 border-on-background pt-stack-sm flex flex-col gap-stack-sm">
+<a class="font-label-bold text-label-bold uppercase flex items-center gap-2 text-on-surface p-stack-sm hover:bg-surface-variant neo-button" href="#">
+<span class="material-symbols-outlined">settings</span>
+                Settings
+            </a>
+<a class="font-label-bold text-label-bold uppercase flex items-center gap-2 text-on-surface p-stack-sm hover:bg-surface-variant neo-button" href="#">
+<span class="material-symbols-outlined">logout</span>
+                Sign Out
+            </a>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-1 md:ml-64 p-margin-mobile md:p-margin-desktop">
+<!-- Header -->
+<header class="mb-stack-lg border-b-8 border-on-background pb-stack-sm flex justify-between items-end flex-wrap gap-stack-md">
+<div>
+<h2 class="font-display-xl text-display-xl font-black uppercase tracking-tighter">Tags</h2>
+<p class="font-body-lg text-body-lg font-bold mt-unit">Manage taxonomy and classification stickers.</p>
+</div>
+<!-- Create Tag Form -->
+<form class="flex gap-2 items-stretch bg-surface p-stack-sm border-4 border-on-background hard-shadow transform -rotate-1 hover:rotate-0 transition-transform">
+<input class="neo-input border-4 border-on-background p-2 font-label-bold text-label-bold uppercase bg-surface-container-lowest w-48 md:w-64" placeholder="NEW_TAG_NAME" type="text"/>
+<select class="neo-input border-4 border-on-background p-2 font-label-bold text-label-bold uppercase bg-surface-container-lowest cursor-pointer">
+<option>Tech Stack</option>
+<option>Design</option>
+<option>Soft Skill</option>
+</select>
+<button class="bg-vivid-yellow text-on-background font-label-bold text-label-bold uppercase p-2 border-4 border-on-background hard-shadow neo-button" type="submit">
+                    Create
+                </button>
+</form>
+</header>
+<!-- Search & Filter Bar -->
+<section class="mb-stack-lg flex gap-stack-md flex-wrap items-center bg-tertiary-fixed p-stack-sm border-4 border-on-background hard-shadow transform rotate-1">
+<div class="flex-1 flex border-4 border-on-background bg-surface-container-lowest focus-within:bg-vivid-yellow transition-colors">
+<span class="material-symbols-outlined p-2 border-r-4 border-on-background flex items-center justify-center">search</span>
+<input class="w-full p-2 bg-transparent outline-none font-body-md text-body-md font-bold uppercase neo-input border-none placeholder-on-surface-variant" placeholder="Search tags..." type="text"/>
+</div>
+<div class="flex gap-2">
+<button class="border-4 border-on-background px-4 py-2 font-label-bold text-label-bold uppercase bg-primary-container text-on-primary-container hard-shadow neo-button">All</button>
+<button class="border-4 border-on-background px-4 py-2 font-label-bold text-label-bold uppercase bg-surface text-on-surface hard-shadow neo-button">Tech</button>
+<button class="border-4 border-on-background px-4 py-2 font-label-bold text-label-bold uppercase bg-surface text-on-surface hard-shadow neo-button">Design</button>
+</div>
+</section>
+<!-- Tags Grid -->
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-gutter">
+<!-- Tag Card 1 (Tech) -->
+<article class="bg-surface border-4 border-on-background p-stack-md hard-shadow-lg flex flex-col justify-between transform -rotate-2 hover:-rotate-1 transition-transform h-48 relative overflow-hidden group">
+<div class="absolute -right-8 -top-8 w-24 h-24 bg-tertiary-fixed rounded-full border-4 border-on-background opacity-50 pointer-events-none"></div>
+<div>
+<span class="inline-block bg-on-background text-on-primary font-label-mono text-label-mono uppercase px-2 py-1 border-2 border-on-background mb-2">Tech Stack</span>
+<h3 class="font-headline-md text-headline-md font-black uppercase break-words">React.js</h3>
+<p class="font-label-bold text-label-bold mt-2">Posts: 42</p>
+</div>
+<div class="flex justify-between items-center mt-auto pt-4 border-t-4 border-on-background">
+<button class="font-label-bold text-label-bold uppercase hover:bg-vivid-yellow px-2 py-1 border-2 border-transparent hover:border-on-background transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">edit</span> Edit
+                    </button>
+<button class="font-label-bold text-label-bold uppercase hover:bg-hot-red px-2 py-1 border-2 border-transparent hover:border-on-background transition-colors flex items-center gap-1 text-on-background group-hover:text-hot-red group-hover:hover:text-on-background">
+<span class="material-symbols-outlined text-sm">delete</span>
+</button>
+</div>
+</article>
+<!-- Tag Card 2 (Design) -->
+<article class="bg-surface-container-low border-4 border-on-background p-stack-md hard-shadow flex flex-col justify-between transform rotate-1 hover:rotate-2 transition-transform h-48">
+<div>
+<span class="inline-block bg-secondary-container text-on-secondary-container font-label-mono text-label-mono uppercase px-2 py-1 border-2 border-on-background mb-2">Design</span>
+<h3 class="font-headline-md text-headline-md font-black uppercase break-words">Neo-Brutalism</h3>
+<p class="font-label-bold text-label-bold mt-2">Posts: 15</p>
+</div>
+<div class="flex justify-between items-center mt-auto pt-4 border-t-4 border-on-background border-dashed">
+<button class="font-label-bold text-label-bold uppercase hover:bg-vivid-yellow px-2 py-1 border-2 border-transparent hover:border-on-background transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">edit</span> Edit
+                    </button>
+<button class="font-label-bold text-label-bold uppercase hover:bg-hot-red px-2 py-1 border-2 border-transparent hover:border-on-background transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">delete</span>
+</button>
+</div>
+</article>
+<!-- Tag Card 3 (Soft Skill) -->
+<article class="bg-primary-fixed border-4 border-on-background p-stack-md hard-shadow-lg flex flex-col justify-between transform -rotate-1 hover:rotate-0 transition-transform h-48 relative">
+<div class="absolute inset-0 bg-[radial-gradient(#1b1b1b_1px,transparent_1px)] [background-size:16px_16px] opacity-10 pointer-events-none"></div>
+<div class="relative z-10">
+<span class="inline-block bg-primary text-on-primary font-label-mono text-label-mono uppercase px-2 py-1 border-2 border-on-background mb-2">Soft Skill</span>
+<h3 class="font-headline-md text-headline-md font-black uppercase break-words">Leadership</h3>
+<p class="font-label-bold text-label-bold mt-2">Posts: 8</p>
+</div>
+<div class="flex justify-between items-center mt-auto pt-4 border-t-4 border-on-background relative z-10">
+<button class="font-label-bold text-label-bold uppercase hover:bg-vivid-yellow px-2 py-1 border-2 border-transparent hover:border-on-background transition-colors flex items-center gap-1 bg-surface">
+<span class="material-symbols-outlined text-sm">edit</span> Edit
+                    </button>
+<button class="font-label-bold text-label-bold uppercase bg-hot-red text-on-background hover:bg-on-background hover:text-hot-red px-2 py-1 border-2 border-on-background transition-colors flex items-center gap-1 neo-button">
+<span class="material-symbols-outlined text-sm">delete</span>
+</button>
+</div>
+</article>
+<!-- Tag Card 4 (Tech) -->
+<article class="bg-surface border-4 border-on-background p-stack-md hard-shadow flex flex-col justify-between transform rotate-2 hover:rotate-1 transition-transform h-48">
+<div>
+<span class="inline-block bg-on-background text-on-primary font-label-mono text-label-mono uppercase px-2 py-1 border-2 border-on-background mb-2">Tech Stack</span>
+<h3 class="font-headline-md text-headline-md font-black uppercase break-words">Tailwind CSS</h3>
+<p class="font-label-bold text-label-bold mt-2">Posts: 38</p>
+</div>
+<div class="flex justify-between items-center mt-auto pt-4 border-t-4 border-on-background">
+<button class="font-label-bold text-label-bold uppercase hover:bg-vivid-yellow px-2 py-1 border-2 border-transparent hover:border-on-background transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">edit</span> Edit
+                    </button>
+<button class="font-label-bold text-label-bold uppercase hover:bg-hot-red px-2 py-1 border-2 border-transparent hover:border-on-background transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">delete</span>
+</button>
+</div>
+</article>
+<!-- Tag Card 5 (Tech) -->
+<article class="bg-surface border-4 border-on-background p-stack-md hard-shadow-lg flex flex-col justify-between transform -rotate-3 hover:-rotate-2 transition-transform h-48 relative overflow-hidden group bg-vivid-yellow">
+<div>
+<span class="inline-block bg-on-background text-on-primary font-label-mono text-label-mono uppercase px-2 py-1 border-2 border-on-background mb-2">Tech Stack</span>
+<h3 class="font-headline-md text-headline-md font-black uppercase break-words">Python</h3>
+<p class="font-label-bold text-label-bold mt-2">Posts: 112</p>
+</div>
+<div class="flex justify-between items-center mt-auto pt-4 border-t-4 border-on-background">
+<button class="font-label-bold text-label-bold uppercase bg-surface hover:bg-primary-container px-2 py-1 border-2 border-on-background transition-colors flex items-center gap-1 neo-button">
+<span class="material-symbols-outlined text-sm">edit</span> Edit
+                    </button>
+<button class="font-label-bold text-label-bold uppercase hover:bg-hot-red px-2 py-1 border-2 border-transparent hover:border-on-background transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">delete</span>
+</button>
+</div>
+</article>
+</section>
+<!-- Pagination Sticker -->
+<div class="mt-stack-lg flex justify-center">
+<div class="inline-flex border-4 border-on-background bg-surface-container-lowest hard-shadow transform rotate-1">
+<button class="px-4 py-2 font-label-bold text-label-bold border-r-4 border-on-background hover:bg-vivid-yellow transition-colors">PREV</button>
+<span class="px-4 py-2 font-label-bold text-label-bold bg-on-background text-on-primary">1 / 5</span>
+<button class="px-4 py-2 font-label-bold text-label-bold border-l-4 border-on-background hover:bg-vivid-yellow transition-colors">NEXT</button>
+</div>
+</div>
+</main>
+  <script src="../shared/site-nav.js"></script></body></html>
+

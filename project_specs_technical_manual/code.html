@@ -1,0 +1,308 @@
+﻿<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Project Specs Sheet</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<!-- Google Fonts: Space Grotesk -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#ae2f34",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#f9f9f9",
+                        "surface": "#f9f9f9",
+                        "outline": "#8c706f",
+                        "on-tertiary-fixed-variant": "#4a3d7c",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-tint": "#ae2f34",
+                        "on-surface-variant": "#584140",
+                        "inverse-primary": "#ffb3b0",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#ccbeff",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#705d00",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#715d00",
+                        "secondary-fixed-dim": "#e8c426",
+                        "on-secondary-fixed": "#221b00",
+                        "on-primary-container": "#6d0010",
+                        "inverse-surface": "#303030",
+                        "on-primary-fixed-variant": "#8c1520",
+                        "tertiary-container": "#a092d7",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-dim": "#dadada",
+                        "on-secondary-fixed-variant": "#554500",
+                        "secondary-container": "#fdd73b",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#625595",
+                        "on-tertiary-container": "#362967",
+                        "surface-variant": "#e2e2e2",
+                        "on-surface": "#1b1b1b",
+                        "on-tertiary-fixed": "#1e0e4e",
+                        "background": "#f9f9f9",
+                        "surface-container": "#eeeeee",
+                        "secondary-fixed": "#ffe173",
+                        "on-primary-fixed": "#410006",
+                        "on-background": "#1b1b1b",
+                        "on-error": "#ffffff",
+                        "primary-container": "#ff6b6b",
+                        "primary-fixed": "#ffdad8",
+                        "inverse-on-surface": "#f1f1f1",
+                        "surface-container-high": "#e8e8e8",
+                        "tertiary-fixed": "#e7deff",
+                        "outline-variant": "#e0bfbd",
+                        "primary-fixed-dim": "#ffb3b0",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "16px",
+                        "gutter": "24px",
+                        "unit": "4px",
+                        "margin-desktop": "48px",
+                        "stack-sm": "8px",
+                        "stack-lg": "32px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["Space Grotesk"],
+                        "headline-lg": ["Space Grotesk"],
+                        "display-xl": ["Space Grotesk"],
+                        "headline-lg-mobile": ["Space Grotesk"],
+                        "body-md": ["Space Grotesk"],
+                        "headline-md": ["Space Grotesk"],
+                        "label-mono": ["Space Grotesk"],
+                        "body-lg": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["14px", { "lineHeight": "1.0", "fontWeight": "700" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-xl": ["80px", { "lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.1", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "label-mono": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.5", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCI+PHJlY3Qgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjZjkmOWY5Ii8+PGNpcmNsZSBjeD0iMTAiIGN5PSIxMCIgcj0iMSIgZmlsbD0iI2Q0ZDRkNCIvPjwvc3ZnPg==')] antialiased selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar (Shared Component) -->
+<nav class="sticky top-0 z-50 flex justify-between items-center w-full px-gutter py-stack-md bg-background border-b-4 border-black dark:border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+<div class="text-headline-md font-headline-md font-black text-on-background dark:text-on-background uppercase tracking-tighter">
+            SERALATHAN C A
+        </div>
+<ul class="hidden md:flex gap-stack-md items-center">
+<li>
+<a class="text-primary dark:text-primary-container font-bold underline decoration-4 underline-offset-4 hover:bg-secondary-container dark:hover:bg-secondary-container hover:text-on-secondary-container px-2 py-1 transition-all duration-75" href="#">
+                    Projects
+                </a>
+</li>
+<li>
+<a class="text-on-background dark:text-on-background font-label-bold text-label-bold uppercase hover:bg-secondary-container dark:hover:bg-secondary-container hover:text-on-secondary-container px-2 py-1 transition-all duration-75" href="#">
+                    Experience
+                </a>
+</li>
+<li>
+<a class="text-on-background dark:text-on-background font-label-bold text-label-bold uppercase hover:bg-secondary-container dark:hover:bg-secondary-container hover:text-on-secondary-container px-2 py-1 transition-all duration-75" href="#">
+                    Skills
+                </a>
+</li>
+<li>
+<a class="text-on-background dark:text-on-background font-label-bold text-label-bold uppercase hover:bg-secondary-container dark:hover:bg-secondary-container hover:text-on-secondary-container px-2 py-1 transition-all duration-75" href="#">
+                    Case Studies
+                </a>
+</li>
+</ul>
+<button class="bg-primary text-on-primary border-4 border-black font-label-bold text-label-bold uppercase px-6 py-2 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] active:translate-x-1 active:translate-y-1 active:shadow-none transition-all duration-75 hover:bg-primary-container hover:text-on-primary-container">
+            Hire Me
+        </button>
+</nav>
+<!-- Main Canvas: Project Specs Sheet -->
+<main class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg">
+<!-- Header Section -->
+<header class="flex flex-col lg:flex-row justify-between items-start lg:items-end border-b-8 border-black pb-stack-lg mb-stack-lg gap-stack-md">
+<div class="w-full lg:w-2/3">
+<span class="font-label-mono text-label-mono text-primary bg-black text-white px-2 py-1 uppercase block mb-stack-md inline-block">Doc Ref: S-24/SPEC-01</span>
+<h1 class="font-display-xl text-display-xl text-on-background uppercase tracking-tighter leading-none mb-stack-sm break-words">
+                    Project Specs Sheet
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl border-l-4 border-primary pl-stack-sm">
+                    Technical documentation and performance summaries for critical infrastructure deployments and experimental digital prototypes.
+                </p>
+</div>
+<button class="bg-secondary-container text-on-secondary-container border-4 border-black font-label-bold text-label-bold uppercase px-8 py-4 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] flex items-center gap-2 hover:bg-primary hover:text-on-primary active:translate-x-2 active:translate-y-2 active:shadow-none transition-all duration-75 group whitespace-nowrap">
+<span class="material-symbols-outlined font-bold group-active:scale-95 transition-transform" style="font-variation-settings: 'FILL' 1;">picture_as_pdf</span> 
+                Download PDF
+            </button>
+</header>
+<!-- Projects Grid -->
+<div class="grid grid-cols-1 xl:grid-cols-2 gap-stack-lg gap-y-[64px]">
+<!-- Project 1 -->
+<article class="bg-surface border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] flex flex-col relative group">
+<div class="absolute -top-4 -left-4 w-8 h-8 bg-primary border-4 border-black z-10 flex items-center justify-center font-label-mono text-white text-xs">01</div>
+<div class="p-stack-md border-b-4 border-black bg-secondary-fixed flex justify-between items-start">
+<div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-background uppercase tracking-tight">Nexus Core Pipeline</h2>
+<p class="font-label-mono text-label-mono text-on-surface-variant mt-2 uppercase">Status: <span class="bg-black text-white px-1">Deployed</span></p>
+</div>
+<span class="material-symbols-outlined text-4xl text-black">terminal</span>
+</div>
+<div class="flex-grow p-stack-md flex flex-col gap-stack-md">
+<p class="font-body-md text-body-md border-l-4 border-black pl-stack-sm mb-stack-sm">
+                        High-throughput data ingestion engine built to replace a monolithic legacy system. Designed for extreme fault tolerance and real-time event sourcing across distributed nodes.
+                    </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md border-4 border-black p-unit bg-white relative">
+<!-- Tech Specs -->
+<div class="p-stack-sm">
+<h3 class="font-label-bold text-label-bold uppercase text-on-background mb-stack-sm underline decoration-2 underline-offset-4">Technical Specifications</h3>
+<ul class="font-label-mono text-label-mono space-y-2 text-sm">
+<li class="flex justify-between border-b-2 border-dashed border-outline pb-1"><span class="text-on-surface-variant">Arch:</span> <span class="font-bold text-black text-right">Event-Driven Microservices</span></li>
+<li class="flex justify-between border-b-2 border-dashed border-outline pb-1"><span class="text-on-surface-variant">Primary Lang:</span> <span class="font-bold text-black text-right">Rust / Go</span></li>
+<li class="flex justify-between border-b-2 border-dashed border-outline pb-1"><span class="text-on-surface-variant">Message Broker:</span> <span class="font-bold text-black text-right">Apache Kafka</span></li>
+<li class="flex justify-between border-b-2 border-dashed border-outline pb-1"><span class="text-on-surface-variant">Data Store:</span> <span class="font-bold text-black text-right">ScyllaDB</span></li>
+</ul>
+</div>
+<!-- Performance Metrics -->
+<div class="p-stack-sm bg-surface-container border-l-0 md:border-l-4 border-black">
+<h3 class="font-label-bold text-label-bold uppercase text-on-background mb-stack-sm underline decoration-2 underline-offset-4">Performance Metrics</h3>
+<div class="mb-stack-sm">
+<div class="flex justify-between font-label-mono text-label-mono mb-1">
+<span>Throughput</span>
+<span class="font-bold">120k req/s</span>
+</div>
+<div class="w-full h-4 border-2 border-black bg-white">
+<div class="h-full bg-primary w-[85%] border-r-2 border-black"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between font-label-mono text-label-mono mb-1">
+<span>Latency (p99)</span>
+<span class="font-bold">12ms</span>
+</div>
+<div class="w-full h-4 border-2 border-black bg-white">
+<div class="h-full bg-secondary-container w-[15%] border-r-2 border-black"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Project 2 -->
+<article class="bg-surface border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] flex flex-col relative group">
+<div class="absolute -top-4 -left-4 w-8 h-8 bg-secondary-container border-4 border-black z-10 flex items-center justify-center font-label-mono text-black text-xs">02</div>
+<div class="p-stack-md border-b-4 border-black bg-primary-fixed flex justify-between items-start">
+<div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-background uppercase tracking-tight">Void UI System</h2>
+<p class="font-label-mono text-label-mono text-on-surface-variant mt-2 uppercase">Status: <span class="bg-black text-white px-1">Iterating</span></p>
+</div>
+<span class="material-symbols-outlined text-4xl text-black">design_services</span>
+</div>
+<div class="flex-grow p-stack-md flex flex-col gap-stack-md">
+<p class="font-body-md text-body-md border-l-4 border-black pl-stack-sm mb-stack-sm">
+                        A brutalist, high-contrast design system and component library built for underground zines and creator platforms. Emphasizes mechanical feedback and raw visual tension.
+                    </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md border-4 border-black p-unit bg-white relative">
+<!-- Tech Specs -->
+<div class="p-stack-sm">
+<h3 class="font-label-bold text-label-bold uppercase text-on-background mb-stack-sm underline decoration-2 underline-offset-4">Technical Specifications</h3>
+<ul class="font-label-mono text-label-mono space-y-2 text-sm">
+<li class="flex justify-between border-b-2 border-dashed border-outline pb-1"><span class="text-on-surface-variant">Framework:</span> <span class="font-bold text-black text-right">React 18</span></li>
+<li class="flex justify-between border-b-2 border-dashed border-outline pb-1"><span class="text-on-surface-variant">Styling:</span> <span class="font-bold text-black text-right">Tailwind CSS</span></li>
+<li class="flex justify-between border-b-2 border-dashed border-outline pb-1"><span class="text-on-surface-variant">Accessibility:</span> <span class="font-bold text-black text-right">WCAG 2.1 AA</span></li>
+<li class="flex justify-between border-b-2 border-dashed border-outline pb-1"><span class="text-on-surface-variant">Bundle Size:</span> <span class="font-bold text-black text-right">&lt; 45kb Gzipped</span></li>
+</ul>
+</div>
+<!-- Performance Metrics -->
+<div class="p-stack-sm bg-surface-container border-l-0 md:border-l-4 border-black flex flex-col justify-center items-center text-center">
+<h3 class="font-label-bold text-label-bold uppercase text-on-background mb-stack-sm w-full text-left underline decoration-2 underline-offset-4">Performance Metrics</h3>
+<div class="w-full flex justify-around items-center h-full">
+<div class="flex flex-col items-center">
+<span class="font-headline-md text-headline-md text-primary">100</span>
+<span class="font-label-mono text-label-mono uppercase">Lighthouse</span>
+</div>
+<div class="w-1 h-12 bg-black"></div>
+<div class="flex flex-col items-center">
+<span class="font-headline-md text-headline-md text-secondary-container drop-shadow-[2px_2px_0_rgba(0,0,0,1)]">0ms</span>
+<span class="font-label-mono text-label-mono uppercase">Runtime CSS</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full py-stack-lg px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-stack-md bg-on-background dark:bg-on-background border-t-8 border-black mt-stack-lg">
+<div class="text-label-bold font-headline-md text-background">
+            SERALATHAN C A
+        </div>
+<div class="font-label-mono text-label-mono text-surface-variant opacity-80 text-center md:text-left">
+            © 2024 SERALATHAN C A. BUILT FOR THE UNDERGROUND.
+        </div>
+<ul class="flex gap-stack-md font-label-mono text-label-mono">
+<li>
+<a class="text-surface-variant opacity-80 hover:text-primary-container underline transition-colors duration-200" href="#">
+                    Github
+                </a>
+</li>
+<li>
+<a class="text-surface-variant opacity-80 hover:text-primary-container underline transition-colors duration-200" href="#">
+                    LinkedIn
+                </a>
+</li>
+<li>
+<a class="text-surface-variant opacity-80 hover:text-primary-container underline transition-colors duration-200" href="#">
+                    Source
+                </a>
+</li>
+<li>
+<a class="text-surface-variant opacity-80 hover:text-primary-container underline transition-colors duration-200" href="#">
+                    Colophon
+                </a>
+</li>
+</ul>
+</footer>
+  <script src="../shared/site-nav.js"></script></body></html>
+
+

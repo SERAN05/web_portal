@@ -1,0 +1,16 @@
+.webport-border {
+  border: var(--webport-border);
+}
+
+.webport-shadow-sm {
+  box-shadow: var(--webport-shadow-sm);
+}
+
+.webport-shadow-lg {
+  box-shadow: var(--webport-shadow-lg);
+}
+
+.webport-press:active {
+  transform: translate(4px, 4px);
+  box-shadow: none;
+}
