@@ -113,6 +113,103 @@
         .neo-border { border: 4px solid #1b1b1b; }
         .neo-button:active { transform: translate(4px, 4px); box-shadow: none; }
         .neo-card-hover:hover { transform: translate(-4px, -4px); box-shadow: 12px 12px 0px 0px rgba(0,0,0,1); }
+
+        .portrait-sparkles {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        .portrait-sparkle {
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            transform-origin: center;
+            animation: sparkle-drift 5.6s ease-in-out infinite;
+        }
+
+        .portrait-sparkle::before,
+        .portrait-sparkle::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            background: #ffd93d;
+            border: 2px solid #000000;
+            transform: translate(-50%, -50%);
+        }
+
+        .portrait-sparkle::before {
+            width: 3px;
+            height: 11px;
+        }
+
+        .portrait-sparkle::after {
+            width: 11px;
+            height: 3px;
+        }
+
+        .portrait-sparkle.is-cream::before,
+        .portrait-sparkle.is-cream::after {
+            background: #fffdf5;
+        }
+
+        .portrait-sparkle.s1 { top: 7%; right: -2%; animation-delay: 0s; }
+        .portrait-sparkle.s2 { top: 16%; left: -3%; animation-delay: 0.7s; }
+        .portrait-sparkle.s3 { top: 33%; right: -4%; animation-delay: 1.5s; }
+        .portrait-sparkle.s4 { top: 51%; left: -4%; animation-delay: 2.1s; }
+        .portrait-sparkle.s5 { top: 66%; right: -2%; animation-delay: 2.9s; }
+        .portrait-sparkle.s6 { top: 78%; left: 10%; animation-delay: 3.6s; }
+        .portrait-sparkle.s7 { top: 24%; right: 12%; animation-delay: 4.2s; width: 10px; height: 10px; }
+        .portrait-sparkle.s8 { top: 61%; right: 14%; animation-delay: 4.8s; width: 10px; height: 10px; }
+
+        @keyframes sparkle-drift {
+            0% {
+                transform: translate(0, 0) scale(0.94) rotate(0deg);
+                opacity: 0.52;
+            }
+            20% {
+                transform: translate(1px, -1px) scale(1) rotate(4deg);
+                opacity: 0.78;
+            }
+            50% {
+                transform: translate(-1px, 1px) scale(1.06) rotate(-4deg);
+                opacity: 0.66;
+            }
+            80% {
+                transform: translate(1px, 0) scale(0.98) rotate(3deg);
+                opacity: 0.82;
+            }
+            100% {
+                transform: translate(0, 0) scale(0.94) rotate(0deg);
+                opacity: 0.52;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .portrait-sparkle {
+                width: 10px;
+                height: 10px;
+            }
+
+            .portrait-sparkle::before { width: 3px; height: 9px; }
+            .portrait-sparkle::after { width: 9px; height: 3px; }
+
+            .portrait-sparkle.s2,
+            .portrait-sparkle.s4 {
+                left: -1.5%;
+            }
+
+            .portrait-sparkle.s3 {
+                right: -2%;
+            }
+
+            .portrait-sparkle.s7,
+            .portrait-sparkle.s8 {
+                right: 10%;
+            }
+        }
     </style>
 </head>
 <body class="bg-background text-on-background min-h-screen flex flex-col font-body-md overflow-x-hidden selection:bg-secondary-fixed selection:text-on-background">
@@ -164,6 +261,23 @@
 <div class="bg-secondary-fixed text-on-secondary-fixed p-6 neo-border neo-shadow-lg transform rotate-1 w-48 flex flex-col items-center justify-center hover:rotate-0 transition-transform cursor-default mt-4 md:mt-8">
 <span class="font-display-xl text-headline-lg">6+</span>
 <span class="font-label-bold text-label-bold uppercase mt-2 text-center">Blogs</span>
+</div>
+</div>
+</div>
+<div class="relative md:absolute md:right-0 md:top-1/2 md:-translate-y-1/2 md:-translate-x-4 mt-8 self-end w-[min(58vw,260px)] sm:w-[min(44vw,320px)] md:w-[min(38vw,420px)] lg:w-[min(34vw,480px)] pointer-events-none select-none z-0">
+<div class="relative aspect-[3/4]">
+<div class="portrait-sparkles" aria-hidden="true">
+<span class="portrait-sparkle s1"></span>
+<span class="portrait-sparkle s2 is-cream"></span>
+<span class="portrait-sparkle s3"></span>
+<span class="portrait-sparkle s4 is-cream"></span>
+<span class="portrait-sparkle s5"></span>
+<span class="portrait-sparkle s6 is-cream"></span>
+<span class="portrait-sparkle s7"></span>
+<span class="portrait-sparkle s8 is-cream"></span>
+</div>
+<div class="relative h-full overflow-hidden z-10">
+<img src="/dash.png" alt="Seralathan portrait" class="block w-full h-full object-cover object-top" loading="eager" decoding="async" />
 </div>
 </div>
 </div>

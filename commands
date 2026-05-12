@@ -1,0 +1,3 @@
+running: py -m http.server 8000
+stop project : Stop-Process -Id 19800 -Force
+pid : Get-NetTCPConnection -LocalPort 8000 -ErrorAction SilentlyContinue | Select-Object -Property OwningProcess, State
