@@ -225,56 +225,10 @@
     return null;
   }
 
-  function fixBrokenLinks() {
-    var anchors = document.querySelectorAll("a[href='#'], a[href=''], a[href='#/']");
-    for (var i = 0; i < anchors.length; i++) {
-      var anchor = anchors[i];
-      var label = anchor.textContent || anchor.getAttribute("aria-label") || "";
-      var route = guessRouteByLabel(label);
-      anchor.href = route || currentRoute;
-      if (anchor.href && anchor.href.indexOf(window.location.origin) === 0 && route === currentRoute) {
-        anchor.setAttribute("data-webport-self-link", "true");
-      }
-    }
-
-    var buttonLike = document.querySelectorAll("button");
-    for (var j = 0; j < buttonLike.length; j++) {
-      var btn = buttonLike[j];
-      var text = normalizeLabel(btn.textContent || "");
-      var buttonRoute = guessRouteByLabel(text);
-      if (!buttonRoute || btn.closest("a")) {
-        continue;
-      }
-      btn.style.cursor = "pointer";
-      btn.addEventListener("click", (function (route) {
-        return function () {
-          window.location.href = route;
-        };
-      })(buttonRoute));
-    }
-
-    var allAnchors = document.querySelectorAll("a");
-    for (var k = 0; k < allAnchors.length; k++) {
-      var node = allAnchors[k];
-      var href = node.getAttribute("href");
-      if (!href) {
-        continue;
-      }
-      if (href.indexOf("http") === 0 || href.indexOf("mailto:") === 0 || href.indexOf("tel:") === 0) {
-        continue;
-      }
-      var routeForActive = detectCurrentRoute(href);
-      if (routeForActive === currentRoute) {
-        node.setAttribute("aria-current", "page");
-      }
-    }
-  }
-
   function init() {
     addStyles();
     buildPanelNavigation();
     buildRouteRibbon();
-    fixBrokenLinks();
   }
 
   if (document.readyState === "loading") {

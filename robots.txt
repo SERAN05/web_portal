@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin/
+Disallow: /admin_dashboard_seralathan_archive/
+Disallow: /content_editor_seralathan_archive/
+Disallow: /media_library_seralathan_archive/
+Disallow: /settings_seralathan_admin_panel/
+Disallow: /sign_in_seralathan_admin_panel/
+Disallow: /system_feedback_admin_panel/
+Disallow: /tags_manager_seralathan_archive/
+Disallow: /access_denied_restricted_area/
+Disallow: /404_lost_in_the_void/
+Disallow: /shared/
+Disallow: /styles/
+
+Sitemap: https://YOUR_DOMAIN/sitemap.xml

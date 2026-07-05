@@ -233,8 +233,8 @@
                     Dev Log
                 </h1>
 <p class="font-headline-md text-headline-md bg-inverse-surface text-on-tertiary inline-block px-4 py-2 border-4 border-on-background shadow-[4px_4px_0px_0px_#000000] rotate-[1deg]">
-                    RAW // UNFILTERED // TRANSMISSIONS
-                </p>
+                                        CONTENT SYNC // VERIFIED // ENGINEERING NOTES
+                                </p>
 </div>
 </header>
 <!-- The Feed -->
@@ -248,22 +248,22 @@
 <div class="flex flex-wrap justify-between items-start mb-stack-md gap-stack-sm border-b-4 border-on-background pb-stack-sm">
 <div class="flex items-center gap-stack-sm">
 <span class="bg-secondary-fixed text-on-secondary-fixed border-2 border-on-background px-2 py-1 font-label-bold text-label-bold uppercase">
-                                    EXPERIMENTAL
-                                </span>
-<time class="font-label-mono text-label-mono bg-on-background text-background px-2 py-1">2024.10.28 // 14:32:00Z</time>
+                                                                        VERIFIED
+                                                                </span>
+<time class="font-label-mono text-label-mono bg-on-background text-background px-2 py-1">2026.07.05 // 09:30:00Z</time>
 </div>
 <span class="material-symbols-outlined text-4xl" data-icon="terminal">terminal</span>
 </div>
-<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-stack-md">Memory Leak Hunt: Redux</h2>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-stack-md">Skills Page Rework</h2>
 <div class="font-label-mono text-label-mono space-y-4">
 <p class="bg-surface-variant p-4 border-2 border-on-background">
-                                &gt; Profiler showed a massive spike during garbage collection.<br/>
-                                &gt; Suspected detached DOM nodes in the infinite scroll component.<br/>
-                                &gt; Instrumenting the V8 engine for heap snapshots.
+                                &gt; Grouped the skill page into primary skills, working knowledge, and current focus.<br/>
+                                &gt; Kept the existing card layout and avoided any visual redesign.<br/>
+                                &gt; Replaced claim-heavy wording with concise, portfolio-ready descriptions.
                             </p>
 <img class="w-full h-48 object-cover border-4 border-on-background grayscale contrast-150 mix-blend-multiply" data-alt="A raw, glitch-art aesthetic image showing fragmented digital data and corrupted UI elements. The visual style is heavily pixelated and chaotic, relying on high-contrast neon red and stark white against a deep black background. The mood is tense and technical, fitting a neo-brutalist, punk-rock developer log. It looks like a corrupted screenshot printed on a cheap office printer." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOQfbB-aHS-3VaRVcS9LwGMUvI641TuPas68Sr9LZKzupOpNpcutN-U1__zQm71J8NBnZbXExMpzb7Tzap9XmEQPEvX6RQBXAn9yEG0S_Ml9LzfF-58P2cKtNg9vHx2tuMkp_CccfWBwkCq-NS0yj2kjc-OlsDQp1KdfVK0UJ5ybYVZy_u54AZGOFFbdlSZxaF_8sbkxF-dhnFu6FcKKed9lyAEqNLHSySosRiI9sttO7cRKFpqpf2EYM1WCfbdyvlGdK8dZkQ7-FZ"/>
 <p class="font-body-lg text-body-lg">
-                                The culprit seems to be an unhandled event listener clinging to scope. Needs a surgical rewrite of the lifecycle hooks. Will deploy a temporary patch to production while I rewrite the module.
+                                This pass is now internally consistent with the revised engineering story and ready to anchor the remaining content pages.
                             </p>
 </div>
 </div>
@@ -274,19 +274,19 @@
 <div class="flex flex-wrap justify-between items-start mb-stack-md gap-stack-sm border-b-4 border-on-background pb-stack-sm">
 <div class="flex items-center gap-stack-sm">
 <span class="bg-background text-on-background border-2 border-on-background px-2 py-1 font-label-bold text-label-bold uppercase">
-                                    BROKEN
-                                </span>
-<time class="font-label-mono text-label-mono bg-on-background text-background px-2 py-1">2024.10.25 // 09:15:00Z</time>
+                                                                        SYNCED
+                                                                </span>
+<time class="font-label-mono text-label-mono bg-on-background text-background px-2 py-1">2026.07.05 // 11:10:00Z</time>
 </div>
 <span class="material-symbols-outlined text-4xl" data-icon="bug_report">bug_report</span>
 </div>
-<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-stack-md text-on-primary-container">API Rate Limit Catastrophe</h2>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-stack-md text-on-primary-container">Project Showcase Copy Pass</h2>
 <div class="font-label-mono text-label-mono space-y-4 text-on-primary-container">
 <div class="bg-on-background text-error p-4 border-2 border-on-background font-bold">
-                                ERR_TOO_MANY_REQUESTS // Retry-After: 3600
+                                NO REDESIGN // TEXT-ONLY UPDATE
                             </div>
 <p class="font-body-lg text-body-lg">
-                                The new aggregator script went rogue over the weekend. Pushed a bad loop condition that hammered the third-party endpoint. We are currently blacklisted. Re-routing traffic through the secondary proxy pool while I draft an apology email.
+                                Rewrote the project cards to emphasize problem, approach, technologies, learning, and outcome. Removed the unsupported metric-style claims and aligned the buttons and footer labels with the rest of the site.
                             </p>
 </div>
 </div>
@@ -297,21 +297,21 @@
 <div class="flex flex-wrap justify-between items-start mb-stack-md gap-stack-sm border-b-4 border-on-background pb-stack-sm">
 <div class="flex items-center gap-stack-sm">
 <span class="bg-on-background text-background border-2 border-on-background px-2 py-1 font-label-bold text-label-bold uppercase">
-                                    STABLE
-                                </span>
-<time class="font-label-mono text-label-mono bg-on-background text-background px-2 py-1">2024.10.20 // 18:00:00Z</time>
+                                                                        LOCKED
+                                                                </span>
+<time class="font-label-mono text-label-mono bg-on-background text-background px-2 py-1">2026.07.05 // 12:05:00Z</time>
 </div>
 <span class="material-symbols-outlined text-4xl" data-icon="deployed_code">deployed_code</span>
 </div>
-<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-stack-md">v2.4 Core Migration Complete</h2>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-stack-md">Narrative Consistency Check</h2>
 <div class="font-label-mono text-label-mono space-y-4">
 <p class="font-body-lg text-body-lg">
-                                Successfully migrated the core database infrastructure to the new cluster. Latency has dropped by 40% across the board. The Neo-Brutalist design tokens have also been fully integrated into the shared component library.
+                                Verified the updated homepage, About, experience, and skills pages against the same professional story. The site now reads as one portfolio instead of a mix of unrelated archive entries.
                             </p>
 <ul class="list-none space-y-2 border-l-4 border-on-background pl-4">
-<li>[x] Zero downtime observed during switch.</li>
-<li>[x] All E2E tests passing in CI/CD pipeline.</li>
-<li>[x] Legacy tables archived to cold storage.</li>
+<li>[x] No layout changes introduced.</li>
+<li>[x] No color, token, or portrait changes introduced.</li>
+<li>[x] Remaining pages can follow the same content-sync pattern.</li>
 </ul>
 </div>
 </div>
@@ -327,15 +327,15 @@
             </div>
 <nav class="w-full md:w-auto">
 <ul class="flex flex-col gap-stack-sm">
-<li><a class="text-background hover:skew-x-2 transition-transform transition-all duration-200 block border-b-2 border-transparent hover:border-secondary-fixed-dim" href="#">Github</a></li>
+<li><a class="text-background hover:skew-x-2 transition-transform transition-all duration-200 block border-b-2 border-transparent hover:border-secondary-fixed-dim" href="#">GitHub</a></li>
 <li><a class="text-background hover:skew-x-2 transition-transform transition-all duration-200 block border-b-2 border-transparent hover:border-secondary-fixed-dim" href="#">LinkedIn</a></li>
-<li><a class="text-background hover:skew-x-2 transition-transform transition-all duration-200 block border-b-2 border-transparent hover:border-secondary-fixed-dim" href="#">Source Code</a></li>
-<li><a class="text-background hover:skew-x-2 transition-transform transition-all duration-200 block border-b-2 border-transparent hover:border-secondary-fixed-dim" href="#">Status</a></li>
+<li><a class="text-background hover:skew-x-2 transition-transform transition-all duration-200 block border-b-2 border-transparent hover:border-secondary-fixed-dim" href="#">Projects</a></li>
+<li><a class="text-background hover:skew-x-2 transition-transform transition-all duration-200 block border-b-2 border-transparent hover:border-secondary-fixed-dim" href="#">Dev Log</a></li>
 </ul>
 </nav>
 </div>
 <div class="font-label-mono text-label-mono text-surface-variant">
-            © 2024 SERALATHAN C A
+                        © 2026 SERALATHAN C A
         </div>
 </footer>
   <script src="../shared/site-nav.js"></script></body></html>
