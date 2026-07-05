@@ -1,0 +1,21 @@
+{
+  "name": "Seralathan C A",
+  "short_name": "Seralathan",
+  "description": "Portfolio of Seralathan C A — Software Engineer, Coimbatore.",
+  "start_url": "/home_seralathan_archive/code.html",
+  "display": "standalone",
+  "background_color": "#f9f9f9",
+  "theme_color": "#1b1b1b",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}

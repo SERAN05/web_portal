@@ -1,13 +1,55 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 
 <html class="dark" lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Seralathan Archive - Admin Dashboard</title>
+<!-- Standard SEO -->
+<meta name="description" content="Admin dashboard prototype for the Seralathan Archive." />
+<meta name="keywords" content="Seralathan C A, Software Engineer, Backend Developer, Coimbatore, Java, Portfolio" />
+<meta name="author" content="Seralathan C A" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://YOUR_DOMAIN/admin_dashboard_seralathan_archive/code.html" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://YOUR_DOMAIN/admin_dashboard_seralathan_archive/code.html" />
+<meta property="og:title" content="Admin Dashboard - Seralathan Archive" />
+<meta property="og:description" content="Admin dashboard prototype for the Seralathan Archive." />
+<meta property="og:image" content="https://YOUR_DOMAIN/assets/og-image.png" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:url" content="https://YOUR_DOMAIN/admin_dashboard_seralathan_archive/code.html" />
+<meta name="twitter:title" content="Admin Dashboard - Seralathan Archive" />
+<meta name="twitter:description" content="Admin dashboard prototype for the Seralathan Archive." />
+<meta name="twitter:image" content="https://YOUR_DOMAIN/assets/og-image.png" />
+
+<!-- Favicons -->
+<link rel="icon" type="image/x-icon" href="/favicon.ico" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+
+<!-- JSON-LD Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Person",
+  "name": "Seralathan C A",
+  "jobTitle": "Software Engineer",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Coimbatore",
+    "addressCountry": "India"
+  },
+  "url": "https://YOUR_DOMAIN",
+  "sameAs": ["YOUR_GITHUB_URL","YOUR_LINKEDIN_URL"]
+}
+</script>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+
 <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
@@ -125,10 +167,10 @@
             SERALATHAN
         </div>
 <div class="hidden md:flex gap-8 items-center font-headline-md text-headline-md">
-<a class="text-on-background dark:text-on-background font-bold hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none transition-all px-2 py-1" href="#">Archive</a>
-<a class="text-on-background dark:text-on-background font-bold hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none transition-all px-2 py-1" href="#">Experience</a>
-<a class="text-on-background dark:text-on-background font-bold hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none transition-all px-2 py-1" href="#">Projects</a>
-<a class="text-primary dark:text-primary-fixed-dim underline decoration-4 underline-offset-8 px-2 py-1" href="#">Admin</a>
+<a class="text-on-background dark:text-on-background font-bold hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none transition-all px-2 py-1" href="../archive_wall_seralathan_archive/code.html">Archive</a>
+<a class="text-on-background dark:text-on-background font-bold hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none transition-all px-2 py-1" href="../experience_timeline_seralathan_archive/code.html">Experience</a>
+<a class="text-on-background dark:text-on-background font-bold hover:bg-secondary-container dark:hover:bg-secondary-fixed transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none transition-all px-2 py-1" href="../projects_seralathan_archive/code.html">Projects</a>
+<a class="text-primary dark:text-primary-fixed-dim underline decoration-4 underline-offset-8 px-2 py-1" href="../sign_in_seralathan_admin_panel/code.html">Admin</a>
 </div>
 <button class="bg-primary text-on-primary font-label-bold px-6 py-2 border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none transition-all">
             Hire Me
@@ -141,24 +183,24 @@
 <h2 class="font-headline-md text-headline-md font-black uppercase tracking-tighter">Control</h2>
 </div>
 <nav class="flex flex-col flex-1 p-4 gap-4 font-label-bold text-label-bold" aria-label="Admin Sidebar Navigation">
-<a aria-current="page" class="flex items-center gap-3 p-3 bg-on-background text-background border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none" href="#">
+<a aria-current="page" class="flex items-center gap-3 p-3 bg-on-background text-background border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none" href="../admin_dashboard_seralathan_archive/code.html">
 <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
                     DASHBOARD
                 </a>
-<a class="flex items-center gap-3 p-3 bg-surface text-on-background border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-transform hover:-translate-y-1 hover:bg-primary-fixed-dim active:translate-x-1 active:translate-y-1 active:shadow-none" href="#">
+<a class="flex items-center gap-3 p-3 bg-surface text-on-background border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-transform hover:-translate-y-1 hover:bg-primary-fixed-dim active:translate-x-1 active:translate-y-1 active:shadow-none" href="../content_editor_seralathan_archive/code.html">
 <span class="material-symbols-outlined">article</span>
                     ALL POSTS
                 </a>
-<a class="flex items-center gap-3 p-3 bg-surface text-on-background border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-transform hover:-translate-y-1 hover:bg-tertiary-fixed-dim active:translate-x-1 active:translate-y-1 active:shadow-none" href="#">
+<a class="flex items-center gap-3 p-3 bg-surface text-on-background border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-transform hover:-translate-y-1 hover:bg-tertiary-fixed-dim active:translate-x-1 active:translate-y-1 active:shadow-none" href="../media_library_seralathan_archive/code.html">
 <span class="material-symbols-outlined">perm_media</span>
                     MEDIA
                 </a>
-<a class="flex items-center gap-3 p-3 bg-surface text-on-background border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-transform hover:-translate-y-1 hover:bg-secondary-fixed active:translate-x-1 active:translate-y-1 active:shadow-none" href="#">
+<a class="flex items-center gap-3 p-3 bg-surface text-on-background border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-transform hover:-translate-y-1 hover:bg-secondary-fixed active:translate-x-1 active:translate-y-1 active:shadow-none" href="../content_editor_seralathan_archive/code.html">
 <span class="material-symbols-outlined">edit_document</span>
                     DRAFTS
                 </a>
 <div class="mt-auto">
-<a class="flex items-center gap-3 p-3 bg-surface text-on-background border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none" href="#">
+<a class="flex items-center gap-3 p-3 bg-surface text-on-background border-4 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-transform hover:-translate-y-1 active:translate-x-1 active:translate-y-1 active:shadow-none" href="../settings_seralathan_admin_panel/code.html">
 <span class="material-symbols-outlined">settings</span>
                         SETTINGS
                     </a>
@@ -287,10 +329,10 @@
                 SERALATHAN
             </div>
 <div class="flex flex-col md:flex-row gap-6 font-headline-md text-headline-md">
-<a class="text-background hover:skew-x-2 transition-transform" href="#">Github</a>
-<a class="text-background hover:skew-x-2 transition-transform" href="#">LinkedIn</a>
-<a class="text-background hover:skew-x-2 transition-transform" href="#">Source Code</a>
-<a class="text-background hover:skew-x-2 transition-transform" href="#">Status</a>
+<a class="text-background hover:skew-x-2 transition-transform" href="YOUR_GITHUB_URL">Github</a>
+<a class="text-background hover:skew-x-2 transition-transform" href="YOUR_LINKEDIN_URL">LinkedIn</a>
+<a class="text-background hover:skew-x-2 transition-transform" href="../projects_seralathan_archive/code.html">Source Code</a>
+<a class="text-background hover:skew-x-2 transition-transform" href="../dev_log_seralathan_archive/code.html">Status</a>
 </div>
 </div>
 <div class="w-full border-t-4 border-background pt-8 font-label-mono text-label-mono tracking-widest flex justify-between items-center">
